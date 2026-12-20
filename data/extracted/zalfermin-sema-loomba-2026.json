@@ -1,0 +1,243 @@
+{
+ "trial_id": "zalfermin-sema-loomba-2026",
+ "trial_name": "Zalfermin (NNC0194-0499, FGF21 analogue) co-administered with semaglutide in MASH with F2-F4c fibrosis: phase 2 dose-ranging RCT (NCT05016882)",
+ "first_author": "Loomba R",
+ "year": 2026,
+ "journal": "Lancet Gastroenterol Hepatol",
+ "doi": "10.1016/S2468-1253(26)00123-8",
+ "pmid": null,
+ "arms": [
+  {
+   "arm_label": "Placebo (pooled)",
+   "drug": "placebo + placebo",
+   "drug_class": "placebo",
+   "is_placebo": true,
+   "dose_value": null,
+   "dose_unit": null,
+   "dose_freq": "QW",
+   "n_randomised": 100,
+   "n_analysed_liverfat": null,
+   "outcomes": [
+    {
+     "variable": "fibrosis_improve_no_mash_worsening_pct",
+     "timepoint_wk": 52,
+     "value": 16,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 100,
+     "stat_type": "% with improvement in liver fibrosis of >=1 NASH CRN stage AND no worsening of MASH (model-based estimate: 16 of 100)",
+     "est_from_figure": false,
+     "source": "Results text p.804 / Fig 2A, p.804"
+    },
+    {
+     "variable": "mash_resolution_no_fibrosis_worsening_pct",
+     "timepoint_wk": 52,
+     "value": 28,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 100,
+     "stat_type": "% with resolution of MASH AND no worsening of liver fibrosis (model-based estimate: 28 of 100)",
+     "est_from_figure": false,
+     "source": "Results text p.805 / Fig 2D, p.804"
+    },
+    {
+     "variable": "weight_change_pct",
+     "timepoint_wk": 52,
+     "value": -1.15,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 100,
+     "stat_type": "mean relative change from baseline in bodyweight (%)",
+     "est_from_figure": false,
+     "source": "Results text, p.807"
+    }
+   ]
+  },
+  {
+   "arm_label": "Zalfermin 30 mg QW (monotherapy)",
+   "drug": "zalfermin (NNC0194-0499)",
+   "drug_class": "FGF21 analogue",
+   "is_placebo": false,
+   "dose_value": 30,
+   "dose_unit": "mg",
+   "dose_freq": "QW",
+   "n_randomised": 101,
+   "n_analysed_liverfat": null,
+   "outcomes": [
+    {
+     "variable": "fibrosis_improve_no_mash_worsening_pct",
+     "timepoint_wk": 52,
+     "value": 22,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 101,
+     "stat_type": "% with improvement in liver fibrosis of >=1 NASH CRN stage AND no worsening of MASH (model-based estimate: 22 of 101)",
+     "est_from_figure": false,
+     "source": "Results text p.805 / Fig 2A, p.804"
+    },
+    {
+     "variable": "mash_resolution_no_fibrosis_worsening_pct",
+     "timepoint_wk": 52,
+     "value": 54,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 101,
+     "stat_type": "% with resolution of MASH AND no worsening of liver fibrosis (model-based estimate: 54 of 101)",
+     "est_from_figure": false,
+     "source": "Results text p.805 / Fig 2D, p.804"
+    },
+    {
+     "variable": "weight_change_pct",
+     "timepoint_wk": 52,
+     "value": -3.11,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 101,
+     "stat_type": "mean relative change from baseline in bodyweight (%)",
+     "est_from_figure": false,
+     "source": "Results text, p.807"
+    }
+   ]
+  },
+  {
+   "arm_label": "Semaglutide 2.4 mg QW (monotherapy)",
+   "drug": "semaglutide",
+   "drug_class": "GLP-1R agonist",
+   "is_placebo": false,
+   "dose_value": 2.4,
+   "dose_unit": "mg",
+   "dose_freq": "QW",
+   "n_randomised": 100,
+   "n_analysed_liverfat": null,
+   "outcomes": [
+    {
+     "variable": "fibrosis_improve_no_mash_worsening_pct",
+     "timepoint_wk": 52,
+     "value": 30,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 100,
+     "stat_type": "% with improvement in liver fibrosis of >=1 NASH CRN stage AND no worsening of MASH (model-based estimate: 30 of 100)",
+     "est_from_figure": false,
+     "source": "Results text p.805 / Fig 2A, p.804"
+    },
+    {
+     "variable": "mash_resolution_no_fibrosis_worsening_pct",
+     "timepoint_wk": 52,
+     "value": 54,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 100,
+     "stat_type": "% with resolution of MASH AND no worsening of liver fibrosis (model-based estimate: 54 of 100)",
+     "est_from_figure": false,
+     "source": "Results text p.805 / Fig 2D, p.804"
+    },
+    {
+     "variable": "weight_change_pct",
+     "timepoint_wk": 52,
+     "value": -11.02,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 100,
+     "stat_type": "mean relative change from baseline in bodyweight (%)",
+     "est_from_figure": false,
+     "source": "Results text, p.807"
+    }
+   ]
+  },
+  {
+   "arm_label": "Zalfermin 30 mg + semaglutide 2.4 mg QW",
+   "drug": "zalfermin (NNC0194-0499) + semaglutide",
+   "drug_class": "other",
+   "is_placebo": false,
+   "dose_value": 30,
+   "dose_unit": "mg",
+   "dose_freq": "QW",
+   "n_randomised": 99,
+   "n_analysed_liverfat": null,
+   "outcomes": [
+    {
+     "variable": "fibrosis_improve_no_mash_worsening_pct",
+     "timepoint_wk": 52,
+     "value": 24,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 99,
+     "stat_type": "% with improvement in liver fibrosis of >=1 NASH CRN stage AND no worsening of MASH (model-based estimate: 24 of 99). PRIMARY ENDPOINT of the trial - NOT MET.",
+     "est_from_figure": false,
+     "source": "Results text p.804 / Fig 2A, p.804"
+    },
+    {
+     "variable": "mash_resolution_no_fibrosis_worsening_pct",
+     "timepoint_wk": 52,
+     "value": 55,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 99,
+     "stat_type": "% with resolution of MASH AND no worsening of liver fibrosis (model-based estimate: 54 of 99; printed as 55% from the unrounded model estimate)",
+     "est_from_figure": false,
+     "source": "Results text p.805 / Fig 2D, p.804"
+    },
+    {
+     "variable": "weight_change_pct",
+     "timepoint_wk": 52,
+     "value": -10.95,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 99,
+     "stat_type": "mean relative change from baseline in bodyweight (%)",
+     "est_from_figure": false,
+     "source": "Results text, p.807"
+    }
+   ]
+  },
+  {
+   "arm_label": "Zalfermin 7.5 mg + semaglutide 2.4 mg QW",
+   "drug": "zalfermin (NNC0194-0499) + semaglutide",
+   "drug_class": "other",
+   "is_placebo": false,
+   "dose_value": 7.5,
+   "dose_unit": "mg",
+   "dose_freq": "QW",
+   "n_randomised": 99,
+   "n_analysed_liverfat": null,
+   "outcomes": []
+  },
+  {
+   "arm_label": "Zalfermin 15 mg + semaglutide 2.4 mg QW",
+   "drug": "zalfermin (NNC0194-0499) + semaglutide",
+   "drug_class": "other",
+   "is_placebo": false,
+   "dose_value": 15,
+   "dose_unit": "mg",
+   "dose_freq": "QW",
+   "n_randomised": 100,
+   "n_analysed_liverfat": null,
+   "outcomes": []
+  },
+  {
+   "arm_label": "Cagrilintide 2.4 mg + semaglutide 2.4 mg QW (exploratory)",
+   "drug": "cagrilintide + semaglutide",
+   "drug_class": "other",
+   "is_placebo": false,
+   "dose_value": 2.4,
+   "dose_unit": "mg",
+   "dose_freq": "QW",
+   "n_randomised": 99,
+   "n_analysed_liverfat": null,
+   "outcomes": []
+  }
+ ]
+}

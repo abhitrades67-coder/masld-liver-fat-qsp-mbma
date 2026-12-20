@@ -1,0 +1,116 @@
+arm_id,M_GLP1R,M_GIPR,M_GCGR,E_GLP1R,E_GIPR,E_GCGR,RP_GLP1R,RP_GIPR,RP_GCGR,cavg_nm,albumin_class,exposure_basis,frac_GLP1R,frac_GIPR,frac_GCGR,bal_GLP1R,bal_GIPR,bal_GCGR
+cotadutide-ph2b-nahra-2021::Placebo QD,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+cotadutide-ph2b-nahra-2021::Cotadutide 100 ug QD,614.6892655367233,0.0,10.133333333333336,0.6720197652872144,0.0,0.032674118658641456,1.02,0.0,0.19,1.0666666666666669,acylated,reported_cavg,0.9837820633382041,0.0,0.016217936661795985,0.8429752066115703,0.0,0.15702479338842976
+cotadutide-ph2b-nahra-2021::Cotadutide 200 ug QD,1229.3785310734465,0.0,20.266666666666673,0.8038418913926857,0.0,0.06328059950041634,1.02,0.0,0.19,2.1333333333333337,acylated,reported_cavg,0.9837820633382041,0.0,0.016217936661795985,0.8429752066115703,0.0,0.15702479338842976
+cotadutide-ph2b-nahra-2021::Cotadutide 300 ug QD,1844.0677966101696,0.0,30.400000000000006,0.8600790513833994,0.0,0.09200968523002424,1.02,0.0,0.19,3.2,acylated,reported_cavg,0.983782063338204,0.0,0.01621793666179598,0.8429752066115703,0.0,0.15702479338842976
+cotadutide-ph2b-nahra-2021::Liraglutide 1.8 mg QD (open-label),28416.666666666668,0.0,0.0,0.9895531050493326,0.0,0.0,1.475,0.0,0.0,34.1,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+dd01-ph2-noureddin-2026::DD01 40 mg QW,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unknown,no_pharmacology,,,,,,
+dd01-ph2-noureddin-2026::Placebo,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+dlift-kuchay-2020::Dulaglutide 1.5 mg QW + usual care,33.559322033898304,0.0,0.0,0.10060975609756098,0.0,0.0,0.045,0.0,0.0,1.32,fc_fusion,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+dlift-kuchay-2020::Usual care (standard type 2 diabetes treatment),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unknown,no_pharmacology,,,,,,
+efino-ph2b-lawitz-2026::Placebo,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+efino-ph2b-lawitz-2026::Efinopegdutide 4 mg QW,2662.0564971751414,0.0,117.796,0.8987190148850623,0.0,0.2819462129843273,0.601,0.0,0.3005,7.840000000000001,fc_fusion,reported_cavg,0.9576250897773523,0.0,0.04237491022264783,0.6666666666666666,0.0,0.3333333333333333
+efino-ph2b-lawitz-2026::Efinopegdutide 7 mg QW,4658.598870056497,0.0,206.143,0.9394990383651296,0.0,0.40728213172957045,0.601,0.0,0.3005,13.72,fc_fusion,reported_cavg,0.9576250897773522,0.0,0.04237491022264784,0.6666666666666666,0.0,0.3333333333333333
+efino-ph2b-lawitz-2026::Efinopegdutide 10 mg QW,6655.141242937853,0.0,294.49,0.9568664403034783,0.0,0.49536577570690843,0.601,0.0,0.3005,19.6,fc_fusion,reported_cavg,0.9576250897773522,0.0,0.04237491022264783,0.6666666666666666,0.0,0.3333333333333333
+efino-ph2b-lawitz-2026::Semaglutide 2.4 mg QW (open-label active comparator),81949.15254237287,0.0,0.0,0.9963525460053166,0.0,0.0,1.934,0.0,0.0,75.0,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+efino-vs-sema-ph2a-2023::Efinopegdutide 10 mg QW,6655.141242937853,0.0,294.49,0.9568664403034783,0.0,0.49536577570690843,0.601,0.0,0.3005,19.6,fc_fusion,reported_cavg,0.9576250897773522,0.0,0.04237491022264783,0.6666666666666666,0.0,0.3333333333333333
+efino-vs-sema-ph2a-2023::Semaglutide 1 mg QW,34145.4802259887,0.0,0.0,0.9912905844821506,0.0,0.0,1.934,0.0,0.0,31.25,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+essence-sanyal-2025::Semaglutide 2.4 mg QW,81949.15254237287,0.0,0.0,0.9963525460053166,0.0,0.0,1.934,0.0,0.0,75.0,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+essence-sanyal-2025::Placebo,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+exen-glargine-liu-2020::Exenatide 10 ug BID,9.62497175141243,0.0,0.0,0.031085902719564875,0.0,0.0,0.827,0.0,0.0,0.020600000000000004,non_acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+exen-glargine-liu-2020::Insulin glargine QD (titrated),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unknown,held_out,,,,,,
+exen-ins-pio-bi-2014::Exenatide 10 ug BID,9.62497175141243,0.0,0.0,0.031085902719564875,0.0,0.0,0.827,0.0,0.0,0.020600000000000004,non_acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+exen-ins-pio-bi-2014::Humalog Mix25 BID (titrated),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unknown,held_out,,,,,,
+exen-ins-pio-bi-2014::Pioglitazone 45 mg QD,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unknown,held_out,,,,,,
+exen-pio-sathyanarayana-2011::Pioglitazone 45 mg QD alone (added to diet and/or metformin),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unknown,held_out,,,,,,
+exen-pio-sathyanarayana-2011::Exenatide 10 ug BID + pioglitazone 45 mg QD,0.0,0.0,0.0,0.0,0.0,0.0,0.827,0.0,0.0,0.0,unknown,held_out,,,,1.0,0.0,0.0
+exen-premix-wang-2020::Exenatide 10 ug BID,9.62497175141243,0.0,0.0,0.031085902719564875,0.0,0.0,0.827,0.0,0.0,0.020600000000000004,non_acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+exen-premix-wang-2020::Humalog Mix25 BID (titrated),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unknown,held_out,,,,,,
+exen-vs-reference-dutour-2016::Exenatide 10 ug BID,9.62497175141243,0.0,0.0,0.031085902719564875,0.0,0.0,0.827,0.0,0.0,0.020600000000000004,non_acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+exen-vs-reference-dutour-2016::Reference treatment (guideline-directed intensification),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unknown,held_out,,,,,,
+exenda-harreiter-2021::Exenatide 2 mg QW + dapagliflozin 10 mg QD,0.0,0.0,0.0,0.0,0.0,0.0,0.827,0.0,0.0,0.0,unknown,held_out,,,,1.0,0.0,0.0
+exenda-harreiter-2021::Placebo QW + dapagliflozin 10 mg QD,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unknown,held_out,,,,,,
+impact-pemvidutide-noureddin-2025::Placebo QW,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+impact-pemvidutide-noureddin-2025::Pemvidutide 1.2 mg QW,5660.564971751411,0.0,500.95999999999987,0.9496692005838752,0.0,0.6254494606472233,0.744,0.0,0.744,13.466666666666665,acylated,reported_cavg,0.9186954524575103,0.0,0.08130454754248967,0.5,0.0,0.5
+impact-pemvidutide-noureddin-2025::Pemvidutide 1.8 mg QW,8490.847457627118,0.0,751.4399999999999,0.9658735973470096,0.0,0.7146770143802784,0.744,0.0,0.744,20.2,acylated,reported_cavg,0.9186954524575103,0.0,0.08130454754248966,0.5,0.0,0.5
+lean-armstrong-2016::Liraglutide 1.8 mg QD,28416.666666666668,0.0,0.0,0.9895531050493326,0.0,0.0,1.475,0.0,0.0,34.1,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+lean-armstrong-2016::Placebo,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+lira-glargine-guo-2020::Liraglutide 1.8 mg OD + metformin,28416.666666666668,0.0,0.0,0.9895531050493326,0.0,0.0,1.475,0.0,0.0,34.1,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+lira-glargine-guo-2020::Insulin glargine + metformin,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unknown,held_out,,,,,,
+lira-glargine-guo-2020::Placebo + metformin,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+lira-glargine-tang-2015::Liraglutide (titrated to 1.8 mg OD or max tolerated),28416.666666666668,0.0,0.0,0.9895531050493326,0.0,0.0,1.475,0.0,0.0,34.1,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+lira-glargine-tang-2015::Insulin glargine (titrated to fasting glucose <7 mmol/L),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unknown,held_out,,,,,,
+lira-highdose-insulin-vanderheiden-2016::Liraglutide 1.8 mg OD + high-dose insulin,28416.666666666668,0.0,0.0,0.9895531050493326,0.0,0.0,1.475,0.0,0.0,34.1,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+lira-highdose-insulin-vanderheiden-2016::Placebo + high-dose insulin,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+lira-lcd-lapinska-2026::Liraglutide (titrated to 1.8 mg OD) + low-calorie diet,28416.666666666668,0.0,0.0,0.9895531050493326,0.0,0.0,1.475,0.0,0.0,34.1,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+lira-lcd-lapinska-2026::Low-calorie diet alone (LCD),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unknown,no_pharmacology,,,,,,
+lira-pcos-frossing-2018::Liraglutide 1.8 mg OD,28416.666666666668,0.0,0.0,0.9895531050493326,0.0,0.0,1.475,0.0,0.0,34.1,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+lira-pcos-frossing-2018::Placebo,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+lira-pio-zhang-2020::Liraglutide 1.2 mg OD,18944.44444444444,0.0,0.0,0.9844110854503464,0.0,0.0,1.475,0.0,0.0,22.73333333333333,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+lira-pio-zhang-2020::Pioglitazone 30 mg OD,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unknown,held_out,,,,,,
+lira-postprandial-matikainen-2019::Liraglutide 1.8 mg OD + dietary counselling,28416.666666666668,0.0,0.0,0.9895531050493326,0.0,0.0,1.475,0.0,0.0,34.1,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+lira-postprandial-matikainen-2019::Placebo + dietary counselling,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+lira-sita-glargine-yan-2019::Liraglutide 1.8 mg OD + metformin,28416.666666666668,0.0,0.0,0.9895531050493326,0.0,0.0,1.475,0.0,0.0,34.1,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+lira-sita-glargine-yan-2019::Sitagliptin 100 mg OD + metformin,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unknown,held_out,,,,,,
+lira-sita-glargine-yan-2019::Insulin glargine (0.2 IU/kg/day titrated) + metformin,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unknown,held_out,,,,,,
+lira-sita-smits-2016::Liraglutide 1.8 mg OD,28416.666666666668,0.0,0.0,0.9895531050493326,0.0,0.0,1.475,0.0,0.0,34.1,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+lira-sita-smits-2016::Sitagliptin 100 mg OD,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unknown,held_out,,,,,,
+lira-sita-smits-2016::Placebo,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+lira-southasian-vaneyk-2019::Liraglutide 1.8 mg OD + standard care,28416.666666666668,0.0,0.0,0.9895531050493326,0.0,0.0,1.475,0.0,0.0,34.1,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+lira-southasian-vaneyk-2019::Placebo + standard care,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+lira-visceral-neeland-2021::Liraglutide 3.0 mg OD,47361.11111111112,0.0,0.0,0.9937055600885885,0.0,0.0,1.475,0.0,0.0,56.833333333333336,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+lira-visceral-neeland-2021::Placebo,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+lira-vs-lifestyle-khoo-2019::Liraglutide 3 mg OD (LI),47361.11111111112,0.0,0.0,0.9937055600885885,0.0,0.0,1.475,0.0,0.0,56.833333333333336,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+lira-vs-lifestyle-khoo-2019::Supervised diet and exercise (DE),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unknown,no_pharmacology,,,,,,
+lira-vs-lifestyle-moolla-2025::Liraglutide 1.8 mg OD,28416.666666666668,0.0,0.0,0.9895531050493326,0.0,0.0,1.475,0.0,0.0,34.1,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+"lira-vs-lifestyle-moolla-2025::Lifestyle (commercial weight-management programme, ~500 kcal/day deficit)",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unknown,no_pharmacology,,,,,,
+magna-victoria-bizino-2020::Liraglutide 1.8 mg OD + standard care,28416.666666666668,0.0,0.0,0.9895531050493326,0.0,0.0,1.475,0.0,0.0,34.1,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+magna-victoria-bizino-2020::Placebo + standard care,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+pemvidutide-12wk-harrison-2025::Placebo QW,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+pemvidutide-12wk-harrison-2025::Pemvidutide 1.2 mg QW,5660.564971751411,0.0,500.95999999999987,0.9496692005838752,0.0,0.6254494606472233,0.744,0.0,0.744,13.466666666666665,acylated,reported_cavg,0.9186954524575103,0.0,0.08130454754248967,0.5,0.0,0.5
+pemvidutide-12wk-harrison-2025::Pemvidutide 1.8 mg QW,8490.847457627118,0.0,751.4399999999999,0.9658735973470096,0.0,0.7146770143802784,0.744,0.0,0.744,20.2,acylated,reported_cavg,0.9186954524575103,0.0,0.08130454754248966,0.5,0.0,0.5
+pemvidutide-12wk-harrison-2025::Pemvidutide 2.4 mg QW,11321.129943502821,0.0,1001.9199999999997,0.974184954349665,0.0,0.7695710949981566,0.744,0.0,0.744,26.93333333333333,acylated,reported_cavg,0.9186954524575103,0.0,0.08130454754248967,0.5,0.0,0.5
+proxymo-cotadutide-shankar-2024::Placebo QD,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+proxymo-cotadutide-shankar-2024::Cotadutide 300 ug QD,1844.0677966101696,0.0,30.400000000000006,0.8600790513833994,0.0,0.09200968523002424,1.02,0.0,0.19,3.2,acylated,reported_cavg,0.983782063338204,0.0,0.01621793666179598,0.8429752066115703,0.0,0.15702479338842976
+proxymo-cotadutide-shankar-2024::Cotadutide 600 ug QD,3688.135593220339,0.0,60.80000000000001,0.9247768805779856,0.0,0.16851441241685147,1.02,0.0,0.19,6.4,acylated,reported_cavg,0.983782063338204,0.0,0.01621793666179598,0.8429752066115703,0.0,0.15702479338842976
+retatrutide-masld-sanyal-2024::Placebo QW,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+retatrutide-masld-sanyal-2024::Retatrutide 1 mg QW,6993.681732580038,477.71373403019754,522.1833333333334,0.9588685096225223,0.6142539511995407,0.6351178771968945,0.403,8.927,0.34,30.716666666666672,acylated,reported_cavg,0.8749124650687637,0.05976218487188366,0.06532535005935261,0.041675284384694936,0.9231644260599793,0.035160289555325755
+retatrutide-masld-sanyal-2024::Retatrutide 4 mg QW,27974.726930320154,1910.8549361207902,2088.7333333333336,0.9893898179551188,0.8643058867867713,0.8744104267254612,0.403,8.927,0.34,122.86666666666669,acylated,reported_cavg,0.8749124650687637,0.05976218487188366,0.06532535005935261,0.041675284384694936,0.9231644260599793,0.035160289555325755
+retatrutide-masld-sanyal-2024::Retatrutide 8 mg QW,55949.45386064031,3821.7098722415803,4177.466666666667,0.9946666148840616,0.9272146732062813,0.9329978261516929,0.403,8.927,0.34,245.73333333333338,acylated,reported_cavg,0.8749124650687637,0.05976218487188366,0.06532535005935261,0.041675284384694936,0.9231644260599793,0.035160289555325755
+retatrutide-masld-sanyal-2024::Retatrutide 12 mg QW,83924.18079096045,5732.56480836237,6266.200000000001,0.9964380775546564,0.9502699084833471,0.9543114739118516,0.403,8.927,0.34,368.6,acylated,reported_cavg,0.8749124650687637,0.059762184871883665,0.06532535005935261,0.041675284384694936,0.9231644260599793,0.035160289555325755
+samara-ajmera-2026::Semaglutide 2.4 mg QW,81949.15254237287,0.0,0.0,0.9963525460053166,0.0,0.0,1.934,0.0,0.0,75.0,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+samara-ajmera-2026::Placebo QW,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+sema-cirrhosis-loomba-2023::Semaglutide 2.4 mg QW,81949.15254237287,0.0,0.0,0.9963525460053166,0.0,0.0,1.934,0.0,0.0,75.0,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+sema-cirrhosis-loomba-2023::Placebo,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+sema-mre-flint-2021::Semaglutide 0.4 mg OD,95607.34463276835,0.0,0.0,0.9968719809609086,0.0,0.0,1.934,0.0,0.0,87.5,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+sema-mre-flint-2021::Placebo OD,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+sema-ph2-newsome-2021::Semaglutide 0.1 mg QD,23901.836158192087,0.0,0.0,0.9876042463043263,0.0,0.0,1.934,0.0,0.0,21.875,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+sema-ph2-newsome-2021::Semaglutide 0.2 mg QD,47803.672316384174,0.0,0.0,0.993763469906687,0.0,0.0,1.934,0.0,0.0,43.75,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+sema-ph2-newsome-2021::Semaglutide 0.4 mg QD,95607.34463276835,0.0,0.0,0.9968719809609086,0.0,0.0,1.934,0.0,0.0,87.5,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+sema-ph2-newsome-2021::Placebo,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+"sema-vs-diet-dusilova-2024::Semaglutide 1 mg QW (16-week treatment period, on top of continuing diet)",34145.4802259887,0.0,0.0,0.9912905844821506,0.0,0.0,1.934,0.0,0.0,31.25,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+sema-vs-diet-dusilova-2024::Dietary intervention alone (16-week control period),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unknown,no_pharmacology,,,,,,
+surmount-j-kadowaki-2025::Placebo,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+surmount-j-kadowaki-2025::Tirzepatide 10 mg QW,8903.57815442561,356.5621370499419,0.0,0.9674039819115631,0.5430744737307625,0.0,0.077,1.0,0.0,204.66666666666663,acylated,reported_cavg,0.9614949530107901,0.038505046989209896,0.0,0.07149489322191273,0.9285051067780873,0.0
+surmount-j-kadowaki-2025::Tirzepatide 15 mg QW,13355.367231638416,534.843205574913,0.0,0.9780306164666942,0.6406510851419032,0.0,0.077,1.0,0.0,307.0,acylated,reported_cavg,0.9614949530107901,0.038505046989209896,0.0,0.07149489322191273,0.9285051067780873,0.0
+surpass3-mri-gastaldelli-2022::Tirzepatide 5 mg QW,4451.789077212805,178.28106852497095,0.0,0.9368658845909955,0.3727537639630889,0.0,0.077,1.0,0.0,102.33333333333331,acylated,reported_cavg,0.9614949530107901,0.038505046989209896,0.0,0.07149489322191273,0.9285051067780873,0.0
+surpass3-mri-gastaldelli-2022::Tirzepatide 10 mg QW,8903.57815442561,356.5621370499419,0.0,0.9674039819115631,0.5430744737307625,0.0,0.077,1.0,0.0,204.66666666666663,acylated,reported_cavg,0.9614949530107901,0.038505046989209896,0.0,0.07149489322191273,0.9285051067780873,0.0
+surpass3-mri-gastaldelli-2022::Tirzepatide 15 mg QW,13355.367231638416,534.843205574913,0.0,0.9780306164666942,0.6406510851419032,0.0,0.077,1.0,0.0,307.0,acylated,reported_cavg,0.9614949530107901,0.038505046989209896,0.0,0.07149489322191273,0.9285051067780873,0.0
+surpass3-mri-gastaldelli-2022::Insulin degludec QD (titrated),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unknown,held_out,,,,,,
+survodutide-ph2-sanyal-2024::Placebo,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+survodutide-ph2-sanyal-2024::Survodutide 2.4 mg QW,5511.412429378531,0.0,60.97,0.9483774377321071,0.0,0.1689060032689697,0.182,0.0,0.02275,53.6,acylated,reported_cavg,0.9890585399023304,0.0,0.01094146009766953,0.888888888888889,0.0,0.11111111111111112
+survodutide-ph2-sanyal-2024::Survodutide 4.8 mg QW,11022.824858757062,0.0,121.94,0.9735048449709102,0.0,0.28899843579655876,0.182,0.0,0.02275,107.2,acylated,reported_cavg,0.9890585399023304,0.0,0.01094146009766953,0.888888888888889,0.0,0.11111111111111112
+survodutide-ph2-sanyal-2024::Survodutide 6.0 mg QW,13778.531073446326,0.0,152.42499999999998,0.9786909587062081,0.0,0.33690666961374816,0.182,0.0,0.02275,134.0,acylated,reported_cavg,0.9890585399023305,0.0,0.010941460097669532,0.888888888888889,0.0,0.11111111111111112
+synchronize-masld-kaplan-2026::Placebo,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+synchronize-masld-kaplan-2026::Survodutide 6.0 mg QW,13778.531073446326,0.0,152.42499999999998,0.9786909587062081,0.0,0.33690666961374816,0.182,0.0,0.02275,134.0,acylated,reported_cavg,0.9890585399023305,0.0,0.010941460097669532,0.888888888888889,0.0,0.11111111111111112
+synergy-nash-loomba-2024::Tirzepatide 5 mg QW,4451.789077212805,178.28106852497095,0.0,0.9368658845909955,0.3727537639630889,0.0,0.077,1.0,0.0,102.33333333333331,acylated,reported_cavg,0.9614949530107901,0.038505046989209896,0.0,0.07149489322191273,0.9285051067780873,0.0
+synergy-nash-loomba-2024::Tirzepatide 10 mg QW,8903.57815442561,356.5621370499419,0.0,0.9674039819115631,0.5430744737307625,0.0,0.077,1.0,0.0,204.66666666666663,acylated,reported_cavg,0.9614949530107901,0.038505046989209896,0.0,0.07149489322191273,0.9285051067780873,0.0
+synergy-nash-loomba-2024::Tirzepatide 15 mg QW,13355.367231638416,534.843205574913,0.0,0.9780306164666942,0.6406510851419032,0.0,0.077,1.0,0.0,307.0,acylated,reported_cavg,0.9614949530107901,0.038505046989209896,0.0,0.07149489322191273,0.9285051067780873,0.0
+synergy-nash-loomba-2024::Placebo,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+zalfermin-sema-loomba-2026::Placebo (pooled),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,acylated,placebo,,,,,,
+zalfermin-sema-loomba-2026::Zalfermin 30 mg QW (monotherapy),0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,unknown,held_out,,,,,,
+zalfermin-sema-loomba-2026::Semaglutide 2.4 mg QW (monotherapy),81949.15254237287,0.0,0.0,0.9963525460053166,0.0,0.0,1.934,0.0,0.0,75.0,acylated,reported_cavg,1.0,0.0,0.0,1.0,0.0,0.0
+zalfermin-sema-loomba-2026::Zalfermin 30 mg + semaglutide 2.4 mg QW,0.0,0.0,0.0,0.0,0.0,0.0,1.934,0.0,0.0,0.0,unknown,held_out,,,,1.0,0.0,0.0
+zalfermin-sema-loomba-2026::Zalfermin 7.5 mg + semaglutide 2.4 mg QW,0.0,0.0,0.0,0.0,0.0,0.0,1.934,0.0,0.0,0.0,unknown,held_out,,,,1.0,0.0,0.0
+zalfermin-sema-loomba-2026::Zalfermin 15 mg + semaglutide 2.4 mg QW,0.0,0.0,0.0,0.0,0.0,0.0,1.934,0.0,0.0,0.0,unknown,held_out,,,,1.0,0.0,0.0
+zalfermin-sema-loomba-2026::Cagrilintide 2.4 mg + semaglutide 2.4 mg QW (exploratory),0.0,0.0,0.0,0.0,0.0,0.0,1.934,0.0,0.0,0.0,unknown,held_out,,,,1.0,0.0,0.0

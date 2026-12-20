@@ -1,0 +1,255 @@
+{
+ "trial_id": "sema-ph2-newsome-2021",
+ "trial_name": "NN9931-4296 phase 2 trial of once-daily subcutaneous semaglutide in biopsy-confirmed NASH (NCT02970942)",
+ "first_author": "Newsome PN",
+ "year": 2021,
+ "journal": "N Engl J Med",
+ "doi": "10.1056/NEJMoa2028395",
+ "pmid": "33185364",
+ "arms": [
+  {
+   "arm_label": "Semaglutide 0.1 mg QD",
+   "drug": "semaglutide",
+   "drug_class": "GLP-1R agonist",
+   "is_placebo": false,
+   "dose_value": 0.1,
+   "dose_unit": "mg",
+   "dose_freq": "QD",
+   "n_randomised": 80,
+   "n_analysed_liverfat": null,
+   "outcomes": [
+    {
+     "variable": "weight_change_pct",
+     "timepoint_wk": 72,
+     "value": -4.84,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 80,
+     "stat_type": "mean change from baseline in body weight (%), in-trial observation period, ANCOVA with multiple imputation from the placebo group; full randomised population",
+     "est_from_figure": false,
+     "source": "Table 2, p.1119"
+    },
+    {
+     "variable": "mash_resolution_no_fibrosis_worsening_pct",
+     "timepoint_wk": 72,
+     "value": 40,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 57,
+     "stat_type": "observed % of patients with NASH resolution and no worsening of fibrosis; F2/F3 subgroup only; missing imputed as non-response",
+     "est_from_figure": false,
+     "source": "Fig 1A, p.1118"
+    },
+    {
+     "variable": "fibrosis_improve_no_mash_worsening_pct",
+     "timepoint_wk": 72,
+     "value": 49,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 57,
+     "stat_type": "observed % of patients with improvement of >=1 fibrosis stage and no worsening of NASH; F2/F3 subgroup only; missing imputed as non-response",
+     "est_from_figure": false,
+     "source": "Fig 1B, p.1118"
+    },
+    {
+     "variable": "hba1c_change_pct",
+     "timepoint_wk": 72,
+     "value": -0.63,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 49,
+     "stat_type": "mean change from baseline in percentage points, patients with type 2 diabetes only (n=49)",
+     "est_from_figure": false,
+     "source": "Table 2, p.1119"
+    }
+   ]
+  },
+  {
+   "arm_label": "Semaglutide 0.2 mg QD",
+   "drug": "semaglutide",
+   "drug_class": "GLP-1R agonist",
+   "is_placebo": false,
+   "dose_value": 0.2,
+   "dose_unit": "mg",
+   "dose_freq": "QD",
+   "n_randomised": 78,
+   "n_analysed_liverfat": null,
+   "outcomes": [
+    {
+     "variable": "weight_change_pct",
+     "timepoint_wk": 72,
+     "value": -8.91,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 78,
+     "stat_type": "mean change from baseline in body weight (%), in-trial observation period; full randomised population",
+     "est_from_figure": false,
+     "source": "Table 2, p.1119"
+    },
+    {
+     "variable": "mash_resolution_no_fibrosis_worsening_pct",
+     "timepoint_wk": 72,
+     "value": 36,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 59,
+     "stat_type": "observed % of patients with NASH resolution and no worsening of fibrosis; F2/F3 subgroup only",
+     "est_from_figure": false,
+     "source": "Fig 1A, p.1118"
+    },
+    {
+     "variable": "fibrosis_improve_no_mash_worsening_pct",
+     "timepoint_wk": 72,
+     "value": 32,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 59,
+     "stat_type": "observed % of patients with improvement of >=1 fibrosis stage and no worsening of NASH; F2/F3 subgroup only",
+     "est_from_figure": false,
+     "source": "Fig 1B, p.1118"
+    },
+    {
+     "variable": "hba1c_change_pct",
+     "timepoint_wk": 72,
+     "value": -1.07,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 51,
+     "stat_type": "mean change from baseline in percentage points, patients with type 2 diabetes only (n=51)",
+     "est_from_figure": false,
+     "source": "Table 2, p.1119"
+    }
+   ]
+  },
+  {
+   "arm_label": "Semaglutide 0.4 mg QD",
+   "drug": "semaglutide",
+   "drug_class": "GLP-1R agonist",
+   "is_placebo": false,
+   "dose_value": 0.4,
+   "dose_unit": "mg",
+   "dose_freq": "QD",
+   "n_randomised": 82,
+   "n_analysed_liverfat": null,
+   "outcomes": [
+    {
+     "variable": "weight_change_pct",
+     "timepoint_wk": 72,
+     "value": -12.51,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 82,
+     "stat_type": "mean change from baseline in body weight (%), in-trial observation period; full randomised population",
+     "est_from_figure": false,
+     "source": "Table 2, p.1119"
+    },
+    {
+     "variable": "mash_resolution_no_fibrosis_worsening_pct",
+     "timepoint_wk": 72,
+     "value": 59,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 56,
+     "stat_type": "observed % of patients with NASH resolution and no worsening of fibrosis; primary end point, F2/F3 subgroup only",
+     "est_from_figure": false,
+     "source": "Fig 1A, p.1118"
+    },
+    {
+     "variable": "fibrosis_improve_no_mash_worsening_pct",
+     "timepoint_wk": 72,
+     "value": 43,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 56,
+     "stat_type": "observed % of patients with improvement of >=1 fibrosis stage and no worsening of NASH; confirmatory secondary end point, F2/F3 subgroup only",
+     "est_from_figure": false,
+     "source": "Fig 1B, p.1118"
+    },
+    {
+     "variable": "hba1c_change_pct",
+     "timepoint_wk": 72,
+     "value": -1.15,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 49,
+     "stat_type": "mean change from baseline in percentage points, patients with type 2 diabetes only (n=49)",
+     "est_from_figure": false,
+     "source": "Table 2, p.1119"
+    }
+   ]
+  },
+  {
+   "arm_label": "Placebo",
+   "drug": "placebo",
+   "drug_class": "placebo",
+   "is_placebo": true,
+   "dose_value": null,
+   "dose_unit": null,
+   "dose_freq": "QD",
+   "n_randomised": 80,
+   "n_analysed_liverfat": null,
+   "outcomes": [
+    {
+     "variable": "weight_change_pct",
+     "timepoint_wk": 72,
+     "value": -0.61,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 80,
+     "stat_type": "mean change from baseline in body weight (%), in-trial observation period; full randomised population",
+     "est_from_figure": false,
+     "source": "Table 2, p.1119"
+    },
+    {
+     "variable": "mash_resolution_no_fibrosis_worsening_pct",
+     "timepoint_wk": 72,
+     "value": 17,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 58,
+     "stat_type": "observed % of patients with NASH resolution and no worsening of fibrosis; F2/F3 subgroup only",
+     "est_from_figure": false,
+     "source": "Fig 1A, p.1118"
+    },
+    {
+     "variable": "fibrosis_improve_no_mash_worsening_pct",
+     "timepoint_wk": 72,
+     "value": 33,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 58,
+     "stat_type": "observed % of patients with improvement of >=1 fibrosis stage and no worsening of NASH; F2/F3 subgroup only",
+     "est_from_figure": false,
+     "source": "Fig 1B, p.1118"
+    },
+    {
+     "variable": "hba1c_change_pct",
+     "timepoint_wk": 72,
+     "value": -0.01,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 50,
+     "stat_type": "mean change from baseline in percentage points, patients with type 2 diabetes only (n=50)",
+     "est_from_figure": false,
+     "source": "Table 2, p.1119"
+    }
+   ]
+  }
+ ]
+}

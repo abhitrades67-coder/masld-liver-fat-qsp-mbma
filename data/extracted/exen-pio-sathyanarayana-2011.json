@@ -1,0 +1,180 @@
+{
+ "trial_id": "exen-pio-sathyanarayana-2011",
+ "trial_name": "Combined exenatide + pioglitazone vs pioglitazone alone, added to diet and/or metformin, on hepatic fat content in type 2 diabetes (Sathyanarayana 2011)",
+ "first_author": "Sathyanarayana P",
+ "year": 2011,
+ "journal": "Obesity (Silver Spring)",
+ "doi": "10.1038/oby.2011.152",
+ "pmid": null,
+ "arms": [
+  {
+   "arm_label": "Pioglitazone 45 mg QD alone (added to diet and/or metformin)",
+   "drug": "pioglitazone",
+   "drug_class": "thiazolidinedione",
+   "is_placebo": false,
+   "dose_value": 45,
+   "dose_unit": "mg",
+   "dose_freq": "QD",
+   "n_randomised": 10,
+   "n_analysed_liverfat": 10,
+   "outcomes": [
+    {
+     "variable": "liverfat_rel_change_pct",
+     "timepoint_wk": 52,
+     "value": -41,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 10,
+     "unit": "% relative change in hepatic fat",
+     "stat_type": "mean relative reduction in hepatic fat from baseline",
+     "est_from_figure": false,
+     "source": "Abstract p.2310 and Discussion p.2313 ('Delta = 61% vs. 41%, P < 0.05'; 'we demonstrated a 41% reduction in hepatic fat content following pioglitazone treatment', p.2314)"
+    },
+    {
+     "variable": "liverfat_endpoint_value",
+     "timepoint_wk": 52,
+     "value": 6.5,
+     "sd": null,
+     "se": 1.9,
+     "ci95": null,
+     "n": 10,
+     "unit": "1H-MRS hepatic fat %",
+     "stat_type": "mean at 12 months (baseline 11.0, SE 3.1)",
+     "est_from_figure": false,
+     "source": "Results (Hepatic fat content), p.2313 / Abstract p.2310 / Fig 1, p.2312"
+    },
+    {
+     "variable": "weight_change_kg",
+     "timepoint_wk": 52,
+     "value": 3.7,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 10,
+     "unit": "kg (WEIGHT GAIN - positive sign)",
+     "stat_type": "mean change from baseline (significant INCREASE; 93.1 SE 7.5 to 96.8 SE 7.3 kg)",
+     "est_from_figure": false,
+     "source": "Results text p.2312 ('Body weight (Delta = 3.7 kg) increased (P < 0.05)') and Abstract p.2310, with pre/post values from Table 1, p.2312"
+    },
+    {
+     "variable": "hba1c_change_pct",
+     "timepoint_wk": 52,
+     "value": -1.0,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 10,
+     "unit": "% (absolute HbA1c percentage points)",
+     "stat_type": "mean change from baseline (8.3 SE 0.4 to 7.3 SE 0.3%)",
+     "est_from_figure": false,
+     "source": "Abstract, p.2310 ('HbA1c (Delta = 1.0%, P < 0.01)'), with pre/post values from Table 1, p.2312"
+    },
+    {
+     "variable": "adiponectin_change",
+     "timepoint_wk": 52,
+     "value": 86,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 10,
+     "unit": "% relative change (INCREASE)",
+     "stat_type": "mean relative increase in plasma adiponectin (8.5 SE 0.8 to 15.8 SE 1.4 ug/mL)",
+     "est_from_figure": false,
+     "source": "Abstract p.2310 and Results (Plasma adiponectin concentration), p.2312-2313 / Fig 1"
+    },
+    {
+     "variable": "triglycerides_change",
+     "timepoint_wk": 52,
+     "value": -14,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 10,
+     "unit": "% relative change",
+     "stat_type": "mean relative decrease in plasma triglyceride (192 SE 25 to 165 SE 19 mg/dL)",
+     "est_from_figure": false,
+     "source": "Abstract p.2310 and Discussion p.2313, with pre/post values from Table 1, p.2312"
+    }
+   ]
+  },
+  {
+   "arm_label": "Exenatide 10 ug BID + pioglitazone 45 mg QD",
+   "drug": "exenatide (twice daily) added to pioglitazone",
+   "drug_class": "GLP-1R agonist",
+   "is_placebo": false,
+   "dose_value": 10,
+   "dose_unit": "ug",
+   "dose_freq": "BID",
+   "n_randomised": 11,
+   "n_analysed_liverfat": 11,
+   "outcomes": [
+    {
+     "variable": "liverfat_rel_change_pct",
+     "timepoint_wk": 52,
+     "value": -61,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 11,
+     "unit": "% relative change in hepatic fat",
+     "stat_type": "mean relative reduction in hepatic fat from baseline",
+     "est_from_figure": false,
+     "source": "Abstract p.2310 and Discussion p.2313 ('Delta = 61% vs. 41%, P < 0.05')"
+    },
+    {
+     "variable": "liverfat_endpoint_value",
+     "timepoint_wk": 52,
+     "value": 4.7,
+     "sd": null,
+     "se": 1.3,
+     "ci95": null,
+     "n": 11,
+     "unit": "1H-MRS hepatic fat %",
+     "stat_type": "mean at 12 months (baseline 12.1, SE 1.7)",
+     "est_from_figure": false,
+     "source": "Results (Hepatic fat content), p.2313 / Abstract p.2310 / Fig 1, p.2312"
+    },
+    {
+     "variable": "weight_change_kg",
+     "timepoint_wk": 52,
+     "value": 0.2,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 11,
+     "unit": "kg (small, NON-significant weight GAIN - positive sign)",
+     "stat_type": "mean change from baseline (NOT significant; 95.5 SE 5.0 to 95.7 SE 5.1 kg). Table 1 marks the week-52 value with *** = P<0.05 vs PIO for the change from baseline, i.e. the weight trajectory differed significantly from the pioglitazone-alone arm.",
+     "est_from_figure": false,
+     "source": "Results text p.2312 ('Body weight (Delta = 0.2 kg) did not change significantly') and Abstract p.2310, with pre/post values from Table 1, p.2312"
+    },
+    {
+     "variable": "adiponectin_change",
+     "timepoint_wk": 52,
+     "value": 193,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 11,
+     "unit": "% relative change (INCREASE)",
+     "stat_type": "mean relative increase in plasma adiponectin (7.9 SE 0.9 to 23.2 SE 2.7 ug/mL, 'almost threefold')",
+     "est_from_figure": false,
+     "source": "Abstract p.2310 and Results (Plasma adiponectin concentration), p.2312-2313 / Fig 1"
+    },
+    {
+     "variable": "triglycerides_change",
+     "timepoint_wk": 52,
+     "value": -38,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 11,
+     "unit": "% relative change",
+     "stat_type": "mean relative decrease in plasma triglyceride (136 SE 13 to 85 SE 7 mg/dL)",
+     "est_from_figure": false,
+     "source": "Abstract p.2310 and Discussion p.2313, with pre/post values from Table 1, p.2312"
+    }
+   ]
+  }
+ ]
+}

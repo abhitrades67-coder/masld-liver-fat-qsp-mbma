@@ -1,0 +1,109 @@
+{
+ "trial_id": "lira-vs-lifestyle-moolla-2025",
+ "trial_name": "Randomised trial comparing matched weight loss through lifestyle intervention versus GLP-1 receptor agonist (liraglutide) therapy in people with MASLD (Moolla 2025, LILI)",
+ "first_author": "Moolla A",
+ "year": 2025,
+ "journal": "JHEP Rep",
+ "doi": "10.1016/j.jhepr.2025.101363",
+ "pmid": "40342635",
+ "arms": [
+  {
+   "arm_label": "Liraglutide 1.8 mg OD",
+   "drug": "liraglutide",
+   "drug_class": "GLP-1R agonist",
+   "is_placebo": false,
+   "dose_value": 1.8,
+   "dose_unit": "mg",
+   "dose_freq": "OD",
+   "n_randomised": null,
+   "n_analysed_liverfat": 15,
+   "outcomes": [
+    {
+     "variable": "liverfat_endpoint_value",
+     "timepoint_wk": 12,
+     "value": 18.1,
+     "sd": null,
+     "se": 1.9,
+     "ci95": null,
+     "n": 15,
+     "stat_type": "mean (SEM) 12-week MRS hepatic steatosis (%); baseline 24.3 (2.3). Marked with the section-sign footnote (p<0.01 baseline vs 12 weeks within group).",
+     "est_from_figure": false,
+     "source": "Table 1, 'MRS hepatic steatosis (%)' row, GLP-1RA liraglutide columns"
+    },
+    {
+     "variable": "liverfat_abs_change_pct",
+     "timepoint_wk": 12,
+     "value": -6.2,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 15,
+     "stat_type": "absolute reduction in liver fat content (percentage points) over 12 weeks, as printed in the Discussion. No dispersion is printed for this value.",
+     "est_from_figure": false,
+     "source": "Discussion, 2nd paragraph: 'the observed reduction in liver fat content (6.2%) in the GLP-1RA arm is similar to previous studies in people with MASLD'. The paper writes it as a bare '%', but it equals the Table 1 baseline-minus-12-week difference in MRS steatosis percentage points (24.3 - 18.1 = 6.2) and is therefore recorded as an ABSOLUTE change; see notes for this judgement."
+    },
+    {
+     "variable": "weight_change_kg",
+     "timepoint_wk": 12,
+     "value": -5.2,
+     "sd": null,
+     "se": 0.7,
+     "ci95": null,
+     "n": 15,
+     "stat_type": "mean (SEM, assumed - the Results text does not label the dispersion) absolute weight change; between-arm p=0.63",
+     "est_from_figure": false,
+     "source": "Results, 'Body weight, composition, physical activity, and blood pressure': 'the magnitude of weight loss was similar in both arms (-4.7 +/- 1.0 vs. -5.2 +/- 0.7 kg, lifestyle vs. liraglutide, p = 0.63)'; the corresponding Table 1 weight values are 106.9 +/- 5.6 -> 101.7 +/- 5.4 kg (p<0.01 within group)"
+    }
+   ]
+  },
+  {
+   "arm_label": "Lifestyle (commercial weight-management programme, ~500 kcal/day deficit)",
+   "drug": "lifestyle intervention (Slimming World programme)",
+   "drug_class": "lifestyle",
+   "is_placebo": false,
+   "dose_value": null,
+   "dose_unit": null,
+   "dose_freq": null,
+   "n_randomised": null,
+   "n_analysed_liverfat": 14,
+   "outcomes": [
+    {
+     "variable": "liverfat_endpoint_value",
+     "timepoint_wk": 12,
+     "value": 13.6,
+     "sd": null,
+     "se": 2.1,
+     "ci95": null,
+     "n": 14,
+     "stat_type": "mean (SEM) 12-week MRS hepatic steatosis (%); baseline 21.1 (2.4). Marked with the section-sign footnote (p<0.01 baseline vs 12 weeks within group).",
+     "est_from_figure": false,
+     "source": "Table 1, 'MRS hepatic steatosis (%)' row, Lifestyle columns"
+    },
+    {
+     "variable": "liverfat_abs_change_pct",
+     "timepoint_wk": 12,
+     "value": -7.5,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 14,
+     "stat_type": "absolute reduction in liver fat content (percentage points) over 12 weeks, as printed in the Discussion. No dispersion is printed.",
+     "est_from_figure": false,
+     "source": "Discussion, 2nd paragraph: 'We observed a 7.5% reduction in liver fat content in the lifestyle arm.' Written as a bare '%', but it equals the Table 1 baseline-minus-12-week difference in MRS steatosis percentage points (21.1 - 13.6 = 7.5) and is therefore recorded as an ABSOLUTE change; see notes."
+    },
+    {
+     "variable": "weight_change_kg",
+     "timepoint_wk": 12,
+     "value": -4.7,
+     "sd": null,
+     "se": 1.0,
+     "ci95": null,
+     "n": 14,
+     "stat_type": "mean (SEM, assumed - the Results text does not label the dispersion) absolute weight change; between-arm p=0.63",
+     "est_from_figure": false,
+     "source": "Results, 'Body weight, composition, physical activity, and blood pressure': '(-4.7 +/- 1.0 vs. -5.2 +/- 0.7 kg, lifestyle vs. liraglutide, p = 0.63)'; the corresponding Table 1 weight values are 104.2 +/- 5.8 -> 99.5 +/- 5.4 kg (p<0.01 within group)"
+    }
+   ]
+  }
+ ]
+}

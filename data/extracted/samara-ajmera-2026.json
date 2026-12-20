@@ -1,0 +1,253 @@
+{
+ "trial_id": "samara-ajmera-2026",
+ "trial_name": "SAMARA: semaglutide 2.4 mg vs placebo in NIT-assessed at-risk MASH (NCT06005012)",
+ "first_author": "Ajmera V",
+ "year": 2026,
+ "journal": "Aliment Pharmacol Ther",
+ "doi": "10.1111/apt.70516",
+ "pmid": null,
+ "arms": [
+  {
+   "arm_label": "Semaglutide 2.4 mg QW",
+   "drug": "semaglutide",
+   "drug_class": "GLP-1R agonist",
+   "is_placebo": false,
+   "dose_value": 2.4,
+   "dose_unit": "mg",
+   "dose_freq": "QW",
+   "n_randomised": 28,
+   "n_analysed_liverfat": 15,
+   "outcomes": [
+    {
+     "variable": "liverfat_rel_change_pct",
+     "timepoint_wk": 52,
+     "value": -35,
+     "sd": 24,
+     "se": null,
+     "ci95": null,
+     "n": 15,
+     "stat_type": "mean (SD) percent change in MRI-PDFF from baseline to end of treatment",
+     "est_from_figure": false,
+     "source": "Results text, p.1082"
+    },
+    {
+     "variable": "resp_liverfat_ge30pct_pct",
+     "timepoint_wk": 52,
+     "value": 60,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 15,
+     "stat_type": "% with >=30% reduction in MRI-PDFF (9 of 15)",
+     "est_from_figure": false,
+     "source": "Table 2, p.1084 / Fig 1B, p.1085"
+    },
+    {
+     "variable": "weight_change_pct",
+     "timepoint_wk": 52,
+     "value": -8,
+     "sd": 6,
+     "se": null,
+     "ci95": null,
+     "n": 28,
+     "stat_type": "mean (SD) percent change in body weight from baseline to end of treatment",
+     "est_from_figure": false,
+     "source": "Table 2, p.1084 / Fig 1C, p.1085"
+    },
+    {
+     "variable": "alt_change_u_l",
+     "timepoint_wk": 52,
+     "value": -31.8,
+     "sd": 27.6,
+     "se": null,
+     "ci95": null,
+     "n": 28,
+     "stat_type": "mean (SD) absolute change in ALT (U/L) from baseline to end of treatment",
+     "est_from_figure": false,
+     "source": "Table 2, p.1084"
+    },
+    {
+     "variable": "ast_change_u_l",
+     "timepoint_wk": 52,
+     "value": -18.2,
+     "sd": 18.0,
+     "se": null,
+     "ci95": null,
+     "n": 28,
+     "stat_type": "mean (SD) absolute change in AST (U/L) from baseline to end of treatment",
+     "est_from_figure": false,
+     "source": "Table 2, p.1084"
+    },
+    {
+     "variable": "hba1c_change_pct",
+     "timepoint_wk": 52,
+     "value": -0.56,
+     "sd": 0.49,
+     "se": null,
+     "ci95": null,
+     "n": 28,
+     "stat_type": "mean (SD) absolute change in HbA1c (%-points) from baseline to end of treatment",
+     "est_from_figure": false,
+     "source": "Table 2, p.1084"
+    },
+    {
+     "variable": "liver_stiffness_change_kpa",
+     "timepoint_wk": 52,
+     "value": -2.0,
+     "sd": 5.4,
+     "se": null,
+     "ci95": null,
+     "n": 28,
+     "stat_type": "mean (SD) absolute change in VCTE liver stiffness (kPa) from baseline to end of treatment",
+     "est_from_figure": false,
+     "source": "Table 2, p.1084"
+    },
+    {
+     "variable": "triglycerides_change",
+     "timepoint_wk": 52,
+     "value": -26.8,
+     "sd": 40.4,
+     "se": null,
+     "ci95": null,
+     "n": 28,
+     "stat_type": "mean (SD) absolute change in triglycerides (mg/dL) from baseline to end of treatment",
+     "est_from_figure": false,
+     "source": "Table 2, p.1084"
+    },
+    {
+     "variable": "ldl_change",
+     "timepoint_wk": 52,
+     "value": -7.3,
+     "sd": 25.1,
+     "se": null,
+     "ci95": null,
+     "n": 28,
+     "stat_type": "mean (SD) absolute change in LDL cholesterol (mg/dL) from baseline to end of treatment",
+     "est_from_figure": false,
+     "source": "Table 2, p.1084"
+    }
+   ]
+  },
+  {
+   "arm_label": "Placebo QW",
+   "drug": "placebo",
+   "drug_class": "placebo",
+   "is_placebo": true,
+   "dose_value": null,
+   "dose_unit": null,
+   "dose_freq": "QW",
+   "n_randomised": 27,
+   "n_analysed_liverfat": 12,
+   "outcomes": [
+    {
+     "variable": "liverfat_rel_change_pct",
+     "timepoint_wk": 52,
+     "value": -17,
+     "sd": 25,
+     "se": null,
+     "ci95": null,
+     "n": 12,
+     "stat_type": "mean (SD) percent change in MRI-PDFF from baseline to end of treatment",
+     "est_from_figure": false,
+     "source": "Results text, p.1082"
+    },
+    {
+     "variable": "resp_liverfat_ge30pct_pct",
+     "timepoint_wk": 52,
+     "value": 17,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 12,
+     "stat_type": "% with >=30% reduction in MRI-PDFF (2 of 12)",
+     "est_from_figure": false,
+     "source": "Table 2, p.1084 / Fig 1B, p.1085"
+    },
+    {
+     "variable": "weight_change_pct",
+     "timepoint_wk": 52,
+     "value": -1,
+     "sd": 4,
+     "se": null,
+     "ci95": null,
+     "n": 27,
+     "stat_type": "mean (SD) percent change in body weight from baseline to end of treatment",
+     "est_from_figure": false,
+     "source": "Table 2, p.1084 / Fig 1C, p.1085"
+    },
+    {
+     "variable": "alt_change_u_l",
+     "timepoint_wk": 52,
+     "value": -8.6,
+     "sd": 29.5,
+     "se": null,
+     "ci95": null,
+     "n": 27,
+     "stat_type": "mean (SD) absolute change in ALT (U/L) from baseline to end of treatment",
+     "est_from_figure": false,
+     "source": "Table 2, p.1084"
+    },
+    {
+     "variable": "ast_change_u_l",
+     "timepoint_wk": 52,
+     "value": -7.5,
+     "sd": 21.2,
+     "se": null,
+     "ci95": null,
+     "n": 27,
+     "stat_type": "mean (SD) absolute change in AST (U/L) from baseline to end of treatment",
+     "est_from_figure": false,
+     "source": "Table 2, p.1084"
+    },
+    {
+     "variable": "hba1c_change_pct",
+     "timepoint_wk": 52,
+     "value": 0.02,
+     "sd": 0.53,
+     "se": null,
+     "ci95": null,
+     "n": 27,
+     "stat_type": "mean (SD) absolute change in HbA1c (%-points) from baseline to end of treatment",
+     "est_from_figure": false,
+     "source": "Table 2, p.1084"
+    },
+    {
+     "variable": "liver_stiffness_change_kpa",
+     "timepoint_wk": 52,
+     "value": -1.81,
+     "sd": 3.1,
+     "se": null,
+     "ci95": null,
+     "n": 27,
+     "stat_type": "mean (SD) absolute change in VCTE liver stiffness (kPa) from baseline to end of treatment",
+     "est_from_figure": false,
+     "source": "Table 2, p.1084"
+    },
+    {
+     "variable": "triglycerides_change",
+     "timepoint_wk": 52,
+     "value": -23.6,
+     "sd": 67.8,
+     "se": null,
+     "ci95": null,
+     "n": 27,
+     "stat_type": "mean (SD) absolute change in triglycerides (mg/dL) from baseline to end of treatment",
+     "est_from_figure": false,
+     "source": "Table 2, p.1084"
+    },
+    {
+     "variable": "ldl_change",
+     "timepoint_wk": 52,
+     "value": 6.1,
+     "sd": 31.9,
+     "se": null,
+     "ci95": null,
+     "n": 27,
+     "stat_type": "mean (SD) absolute change in LDL cholesterol (mg/dL) from baseline to end of treatment",
+     "est_from_figure": false,
+     "source": "Table 2, p.1084"
+    }
+   ]
+  }
+ ]
+}

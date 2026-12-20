@@ -1,0 +1,431 @@
+{
+ "trial_id": "exenda-harreiter-2021",
+ "trial_name": "EXENDA: exenatide once weekly + dapagliflozin vs placebo + dapagliflozin in type 2 diabetes on metformin",
+ "first_author": "Harreiter J",
+ "year": 2021,
+ "journal": "Diabetes Obes Metab",
+ "doi": "10.1111/dom.14319",
+ "pmid": null,
+ "arms": [
+  {
+   "arm_label": "Exenatide 2 mg QW + dapagliflozin 10 mg QD",
+   "drug": "exenatide (extended-release, once weekly) + dapagliflozin",
+   "drug_class": "GLP-1R agonist",
+   "is_placebo": false,
+   "dose_value": 2,
+   "dose_unit": "mg",
+   "dose_freq": "QW",
+   "n_randomised": 16,
+   "n_analysed_liverfat": 16,
+   "outcomes": [
+    {
+     "variable": "liverfat_abs_change_pct",
+     "timepoint_wk": 24,
+     "value": -4.41,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -8.16,
+      -0.67
+     ],
+     "n": 16,
+     "unit": "HCL fat-fraction percentage points",
+     "stat_type": "mean within-group change from baseline to end of study (paired t-test)",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136 (abstract p.1129 rounds this to -4.4%, 95% CI -8.2 to -0.7)"
+    },
+    {
+     "variable": "liverfat_rel_change_pct",
+     "timepoint_wk": 24,
+     "value": -35.6,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 16,
+     "unit": "% relative change from baseline",
+     "stat_type": "mean relative change from baseline",
+     "est_from_figure": false,
+     "source": "Abstract (Results), p.1129; full relative-change table is in Appendix S1 supplementary material S3"
+    },
+    {
+     "variable": "weight_change_kg",
+     "timepoint_wk": 24,
+     "value": -7.34,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -9.87,
+      -4.82
+     ],
+     "n": 16,
+     "unit": "kg",
+     "stat_type": "mean within-group change from baseline to end of study (paired t-test)",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136 (abstract p.1129 rounds this to -7.3 kg)"
+    },
+    {
+     "variable": "bmi_change",
+     "timepoint_wk": 24,
+     "value": -2.43,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -3.26,
+      -1.6
+     ],
+     "n": 16,
+     "unit": "kg/m2",
+     "stat_type": "mean within-group change from baseline to end of study",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136"
+    },
+    {
+     "variable": "waist_change_cm",
+     "timepoint_wk": 24,
+     "value": -4.23,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -6.82,
+      -1.63
+     ],
+     "n": 16,
+     "unit": "cm",
+     "stat_type": "mean within-group change from baseline to end of study",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136"
+    },
+    {
+     "variable": "alt_change_u_l",
+     "timepoint_wk": 24,
+     "value": -10.13,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -16.94,
+      -3.31
+     ],
+     "n": 16,
+     "unit": "U/L",
+     "stat_type": "mean within-group change from baseline to end of study",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136"
+    },
+    {
+     "variable": "ast_change_u_l",
+     "timepoint_wk": 24,
+     "value": -6.88,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -13.39,
+      -0.36
+     ],
+     "n": 16,
+     "unit": "U/L",
+     "stat_type": "mean within-group change from baseline to end of study",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136"
+    },
+    {
+     "variable": "fasting_glucose_change",
+     "timepoint_wk": 24,
+     "value": -3.7,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -5.7,
+      -1.7
+     ],
+     "n": 16,
+     "unit": "mmol/L",
+     "stat_type": "mean within-group change from baseline to end of study",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136"
+    },
+    {
+     "variable": "insulin_change",
+     "timepoint_wk": 24,
+     "value": 1.27,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -6.71,
+      9.24
+     ],
+     "n": 16,
+     "unit": "uU/mL (fasting insulin)",
+     "stat_type": "mean within-group change from baseline to end of study",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136"
+    },
+    {
+     "variable": "homa_ir_change",
+     "timepoint_wk": 24,
+     "value": -2.17,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -4.68,
+      -0.35
+     ],
+     "n": 16,
+     "unit": "HOMA-IR units",
+     "stat_type": "mean within-group change from baseline to end of study",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136"
+    },
+    {
+     "variable": "triglycerides_change",
+     "timepoint_wk": 24,
+     "value": -0.26,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -0.53,
+      0.02
+     ],
+     "n": 16,
+     "unit": "mmol/L",
+     "stat_type": "mean within-group change from baseline to end of study",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136"
+    },
+    {
+     "variable": "ldl_change",
+     "timepoint_wk": 24,
+     "value": -0.31,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -0.81,
+      0.19
+     ],
+     "n": 16,
+     "unit": "mmol/L",
+     "stat_type": "mean within-group change from baseline to end of study",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136"
+    },
+    {
+     "variable": "hdl_change",
+     "timepoint_wk": 24,
+     "value": 0.04,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -0.03,
+      0.1
+     ],
+     "n": 16,
+     "unit": "mmol/L",
+     "stat_type": "mean within-group change from baseline to end of study",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136"
+    }
+   ]
+  },
+  {
+   "arm_label": "Placebo QW + dapagliflozin 10 mg QD",
+   "drug": "dapagliflozin (with matched placebo injection)",
+   "drug_class": "SGLT2 inhibitor",
+   "is_placebo": false,
+   "dose_value": 10,
+   "dose_unit": "mg",
+   "dose_freq": "QD",
+   "n_randomised": 14,
+   "n_analysed_liverfat": 14,
+   "outcomes": [
+    {
+     "variable": "liverfat_abs_change_pct",
+     "timepoint_wk": 24,
+     "value": -3.87,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -6.04,
+      -1.69
+     ],
+     "n": 14,
+     "unit": "HCL fat-fraction percentage points",
+     "stat_type": "mean within-group change from baseline to end of study (paired t-test)",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136 (abstract p.1129 rounds this to -3.9%, 95% CI -6.0 to -1.7)"
+    },
+    {
+     "variable": "liverfat_rel_change_pct",
+     "timepoint_wk": 24,
+     "value": -32.3,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 14,
+     "unit": "% relative change from baseline",
+     "stat_type": "mean relative change from baseline",
+     "est_from_figure": false,
+     "source": "Abstract (Results), p.1129; full relative-change table is in Appendix S1 supplementary material S3"
+    },
+    {
+     "variable": "weight_change_kg",
+     "timepoint_wk": 24,
+     "value": -4.57,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -7.36,
+      -1.79
+     ],
+     "n": 14,
+     "unit": "kg",
+     "stat_type": "mean within-group change from baseline to end of study (paired t-test)",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136 (abstract p.1129 rounds this to -4.6 kg)"
+    },
+    {
+     "variable": "bmi_change",
+     "timepoint_wk": 24,
+     "value": -1.52,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -2.45,
+      -0.59
+     ],
+     "n": 14,
+     "unit": "kg/m2",
+     "stat_type": "mean within-group change from baseline to end of study",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136"
+    },
+    {
+     "variable": "waist_change_cm",
+     "timepoint_wk": 24,
+     "value": -3.69,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -5.67,
+      -1.71
+     ],
+     "n": 14,
+     "unit": "cm",
+     "stat_type": "mean within-group change from baseline to end of study",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136"
+    },
+    {
+     "variable": "alt_change_u_l",
+     "timepoint_wk": 24,
+     "value": -11.57,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -23.55,
+      0.41
+     ],
+     "n": 14,
+     "unit": "U/L",
+     "stat_type": "mean within-group change from baseline to end of study",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136"
+    },
+    {
+     "variable": "ast_change_u_l",
+     "timepoint_wk": 24,
+     "value": -9.07,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -14.17,
+      -3.97
+     ],
+     "n": 14,
+     "unit": "U/L",
+     "stat_type": "mean within-group change from baseline to end of study",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136"
+    },
+    {
+     "variable": "fasting_glucose_change",
+     "timepoint_wk": 24,
+     "value": -1.9,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -3.2,
+      -0.7
+     ],
+     "n": 14,
+     "unit": "mmol/L",
+     "stat_type": "mean within-group change from baseline to end of study",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136"
+    },
+    {
+     "variable": "insulin_change",
+     "timepoint_wk": 24,
+     "value": -2.97,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -6.48,
+      0.63
+     ],
+     "n": 14,
+     "unit": "uU/mL (fasting insulin)",
+     "stat_type": "mean within-group change from baseline to end of study",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136"
+    },
+    {
+     "variable": "homa_ir_change",
+     "timepoint_wk": 24,
+     "value": -2.1,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -4.11,
+      -0.09
+     ],
+     "n": 14,
+     "unit": "HOMA-IR units",
+     "stat_type": "mean within-group change from baseline to end of study",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136"
+    },
+    {
+     "variable": "triglycerides_change",
+     "timepoint_wk": 24,
+     "value": -0.48,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -0.77,
+      -0.19
+     ],
+     "n": 14,
+     "unit": "mmol/L",
+     "stat_type": "mean within-group change from baseline to end of study",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136"
+    },
+    {
+     "variable": "ldl_change",
+     "timepoint_wk": 24,
+     "value": -0.07,
+     "sd": null,
+     "se": null,
+     "ci95": [
+      -0.47,
+      0.33
+     ],
+     "n": 14,
+     "unit": "mmol/L",
+     "stat_type": "mean within-group change from baseline to end of study",
+     "est_from_figure": false,
+     "source": "Table 3, p.1136"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "trial_id": "sema-cirrhosis-loomba-2023",
+ "trial_name": "NN9931-4492: Semaglutide 2.4 mg once weekly in patients with NASH-related compensated cirrhosis (phase 2)",
+ "first_author": "Loomba R",
+ "year": 2023,
+ "journal": "Lancet Gastroenterol Hepatol",
+ "doi": "10.1016/S2468-1253(23)00068-7",
+ "pmid": "36934740",
+ "arms": [
+  {
+   "arm_label": "Semaglutide 2.4 mg QW",
+   "drug": "semaglutide",
+   "drug_class": "GLP-1R agonist",
+   "is_placebo": false,
+   "dose_value": 2.4,
+   "dose_unit": "mg",
+   "dose_freq": "QW",
+   "n_randomised": 47,
+   "n_analysed_liverfat": 38,
+   "outcomes": [
+    {
+     "variable": "liverfat_endpoint_value",
+     "timepoint_wk": 48,
+     "value": 7.84,
+     "sd": 5.14,
+     "se": null,
+     "ci95": null,
+     "n": 38,
+     "stat_type": "week-48 MRI-PDFF (%), arithmetic mean (SD), in-trial",
+     "est_from_figure": false,
+     "source": "Appendix Supplementary Table S4 'Liver imaging and liver enzymes: continuous endpoints (in trial)', appendix p.18"
+    },
+    {
+     "variable": "resp_liverfat_ge30pct_pct",
+     "timepoint_wk": 48,
+     "value": 49.0,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 47,
+     "stat_type": "proportion of patients with a >=30% relative reduction in liver steatosis by MRI-PDFF; 23 of 47",
+     "est_from_figure": false,
+     "source": "Results text, p.516"
+    },
+    {
+     "variable": "weight_change_pct",
+     "timepoint_wk": 48,
+     "value": -8.83,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 46,
+     "stat_type": "relative change in bodyweight from baseline (%)",
+     "est_from_figure": false,
+     "source": "Results text, p.517 and Figure 4A, p.518 (n=46 observations at week 48 printed under Figure 4A)"
+    },
+    {
+     "variable": "hba1c_change_pct",
+     "timepoint_wk": 48,
+     "value": -1.39,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 34,
+     "stat_type": "mean change in HbA1c (%) from baseline, PATIENTS WITH TYPE 2 DIABETES ONLY (n=35 randomised with T2D)",
+     "est_from_figure": false,
+     "source": "Results text, p.517 and Figure 4B, p.518 (n=34 observations at week 48 printed under Figure 4B)"
+    },
+    {
+     "variable": "bmi_change",
+     "timepoint_wk": 48,
+     "value": -3.05,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 47,
+     "stat_type": "change from baseline in BMI (kg/m2), completers on treatment",
+     "est_from_figure": false,
+     "source": "Supplementary Table S5, appendix p.19"
+    },
+    {
+     "variable": "waist_change_cm",
+     "timepoint_wk": 48,
+     "value": -6.19,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 47,
+     "stat_type": "change from baseline in waist circumference (cm), completers on treatment",
+     "est_from_figure": false,
+     "source": "Supplementary Table S5, appendix p.19"
+    },
+    {
+     "variable": "mash_resolution_pct",
+     "timepoint_wk": 48,
+     "value": 34.0,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 47,
+     "stat_type": "proportion with resolution of NASH on biopsy (ITT, missing imputed as non-responders); printed as 16 (34%) of 47",
+     "est_from_figure": false,
+     "source": "Figure 2B, p.517"
+    },
+    {
+     "variable": "fibrosis_improve_no_mash_worsening_pct",
+     "timepoint_wk": 48,
+     "value": 11.0,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 47,
+     "stat_type": "PRIMARY ENDPOINT: proportion with improvement in liver fibrosis of >=1 stage (NASH CRN) without worsening of NASH; printed as 5 (11%) of 47 (Table S3 prints 5 (10.6))",
+     "est_from_figure": false,
+     "source": "Figure 2A, p.517; Supplementary Table S3, appendix p.17"
+    }
+   ]
+  },
+  {
+   "arm_label": "Placebo",
+   "drug": "placebo",
+   "drug_class": "placebo",
+   "is_placebo": true,
+   "dose_value": null,
+   "dose_unit": null,
+   "dose_freq": "QW",
+   "n_randomised": 24,
+   "n_analysed_liverfat": 20,
+   "outcomes": [
+    {
+     "variable": "liverfat_endpoint_value",
+     "timepoint_wk": 48,
+     "value": 11.08,
+     "sd": 4.33,
+     "se": null,
+     "ci95": null,
+     "n": 20,
+     "stat_type": "week-48 MRI-PDFF (%), arithmetic mean (SD), in-trial",
+     "est_from_figure": false,
+     "source": "Appendix Supplementary Table S4 'Liver imaging and liver enzymes: continuous endpoints (in trial)', appendix p.18"
+    },
+    {
+     "variable": "resp_liverfat_ge30pct_pct",
+     "timepoint_wk": 48,
+     "value": 13.0,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 24,
+     "stat_type": "proportion of patients with a >=30% relative reduction in liver steatosis by MRI-PDFF; 3 of 24",
+     "est_from_figure": false,
+     "source": "Results text, p.516"
+    },
+    {
+     "variable": "weight_change_pct",
+     "timepoint_wk": 48,
+     "value": -0.09,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 23,
+     "stat_type": "relative change in bodyweight from baseline (%)",
+     "est_from_figure": false,
+     "source": "Results text, p.517 and Figure 4A, p.518 (n=23 observations at week 48)"
+    },
+    {
+     "variable": "hba1c_change_pct",
+     "timepoint_wk": 48,
+     "value": 0.24,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 18,
+     "stat_type": "mean change in HbA1c (%) from baseline, PATIENTS WITH TYPE 2 DIABETES ONLY (n=18 randomised with T2D); HbA1c ROSE on placebo",
+     "est_from_figure": false,
+     "source": "Results text, p.517 and Figure 4B, p.518"
+    },
+    {
+     "variable": "bmi_change",
+     "timepoint_wk": 48,
+     "value": -0.13,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 24,
+     "stat_type": "change from baseline in BMI (kg/m2), completers on treatment",
+     "est_from_figure": false,
+     "source": "Supplementary Table S5, appendix p.19"
+    },
+    {
+     "variable": "waist_change_cm",
+     "timepoint_wk": 48,
+     "value": 0.82,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 24,
+     "stat_type": "change from baseline in waist circumference (cm), completers on treatment (INCREASED)",
+     "est_from_figure": false,
+     "source": "Supplementary Table S5, appendix p.19"
+    },
+    {
+     "variable": "mash_resolution_pct",
+     "timepoint_wk": 48,
+     "value": 21.0,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 24,
+     "stat_type": "proportion with resolution of NASH on biopsy (ITT, missing imputed as non-responders); printed as 5 (21%) of 24",
+     "est_from_figure": false,
+     "source": "Figure 2B, p.517"
+    },
+    {
+     "variable": "fibrosis_improve_no_mash_worsening_pct",
+     "timepoint_wk": 48,
+     "value": 29.0,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 24,
+     "stat_type": "PRIMARY ENDPOINT: proportion with improvement in liver fibrosis of >=1 stage (NASH CRN) without worsening of NASH; printed as 7 (29%) of 24 (Table S3 prints 7 (29.2))",
+     "est_from_figure": false,
+     "source": "Figure 2A, p.517; Supplementary Table S3, appendix p.17"
+    }
+   ]
+  }
+ ]
+}

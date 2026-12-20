@@ -1,0 +1,35 @@
+{
+ "trial_id": "lira-lcd-lapinska-2026",
+ "trial_name": "Liraglutide (titrated to 1.8 mg/day) plus low-calorie diet vs low-calorie diet alone for 12 weeks in people with obesity - mental-health secondary/exploratory analysis with 1H-MRS liver and muscle fat (Lapinska 2026)",
+ "first_author": "Lapinska L",
+ "year": 2026,
+ "journal": "Diabetes Obes Metab",
+ "doi": "10.1111/dom.71631",
+ "pmid": "43136225",
+ "arms": [
+  {
+   "arm_label": "Liraglutide (titrated to 1.8 mg OD) + low-calorie diet",
+   "drug": "liraglutide plus low-calorie diet",
+   "drug_class": "GLP-1R agonist",
+   "is_placebo": false,
+   "dose_value": 1.8,
+   "dose_unit": "mg",
+   "dose_freq": "OD",
+   "n_randomised": 42,
+   "n_analysed_liverfat": 33,
+   "outcomes": []
+  },
+  {
+   "arm_label": "Low-calorie diet alone (LCD)",
+   "drug": "low-calorie diet (Harris-Benedict BMR x physical activity index minus 500 kcal)",
+   "drug_class": "lifestyle",
+   "is_placebo": false,
+   "dose_value": null,
+   "dose_unit": null,
+   "dose_freq": null,
+   "n_randomised": 42,
+   "n_analysed_liverfat": 34,
+   "outcomes": []
+  }
+ ]
+}

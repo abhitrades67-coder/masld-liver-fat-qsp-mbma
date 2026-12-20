@@ -1,0 +1,61 @@
+{
+ "trial_id": "lira-glargine-tang-2015",
+ "trial_name": "Effects of insulin glargine and liraglutide therapy on liver fat measured by magnetic resonance in type 2 diabetes (Tang 2015)",
+ "first_author": "Tang A",
+ "year": 2015,
+ "journal": "Diabetes Care",
+ "doi": "10.2337/dc14-2548",
+ "pmid": null,
+ "arms": [
+  {
+   "arm_label": "Liraglutide (titrated to 1.8 mg OD or max tolerated)",
+   "drug": "liraglutide",
+   "drug_class": "GLP-1R agonist",
+   "is_placebo": false,
+   "dose_value": 1.8,
+   "dose_unit": "mg",
+   "dose_freq": "OD",
+   "n_randomised": 18,
+   "n_analysed_liverfat": 18,
+   "outcomes": [
+    {
+     "variable": "liverfat_endpoint_value",
+     "timepoint_wk": 12,
+     "value": 12.4,
+     "sd": null,
+     "se": 2.1,
+     "ci95": null,
+     "n": 18,
+     "stat_type": "mean (SE) week-12 single-voxel 1H-MRS fat fraction (%); baseline in the same model was 12.0 +/- 2.1; within-group p=0.80 (no change)",
+     "est_from_figure": false,
+     "source": "Table 2, p.1343"
+    }
+   ]
+  },
+  {
+   "arm_label": "Insulin glargine (titrated to fasting glucose <7 mmol/L)",
+   "drug": "insulin glargine",
+   "drug_class": "basal insulin",
+   "is_placebo": false,
+   "dose_value": 10,
+   "dose_unit": "IU",
+   "dose_freq": "OD (bedtime), titrated",
+   "n_randomised": 17,
+   "n_analysed_liverfat": 17,
+   "outcomes": [
+    {
+     "variable": "liverfat_endpoint_value",
+     "timepoint_wk": 12,
+     "value": 9.9,
+     "sd": null,
+     "se": 1.9,
+     "ci95": null,
+     "n": 17,
+     "stat_type": "mean (SE) week-12 single-voxel 1H-MRS fat fraction (%); baseline in the same model 12.6 +/- 1.9; within-group p=0.06 (trend toward reduction)",
+     "est_from_figure": false,
+     "source": "Table 2, p.1343"
+    }
+   ]
+  }
+ ]
+}

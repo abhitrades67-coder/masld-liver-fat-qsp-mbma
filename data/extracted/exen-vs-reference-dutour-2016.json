@@ -1,0 +1,133 @@
+{
+ "trial_id": "exen-vs-reference-dutour-2016",
+ "trial_name": "Exenatide vs guideline-based reference treatment on ectopic fat stores (EAT, myocardial, hepatic and pancreatic triglyceride content) in obesity with type 2 diabetes (Dutour 2016)",
+ "first_author": "Dutour A",
+ "year": 2016,
+ "journal": "Diabetes Obes Metab",
+ "doi": "10.1111/dom.12680",
+ "pmid": "27106272",
+ "arms": [
+  {
+   "arm_label": "Exenatide 10 ug BID",
+   "drug": "exenatide",
+   "drug_class": "GLP-1R agonist",
+   "is_placebo": false,
+   "dose_value": 10,
+   "dose_unit": "ug",
+   "dose_freq": "BID",
+   "n_randomised": 22,
+   "n_analysed_liverfat": 22,
+   "outcomes": [
+    {
+     "variable": "liverfat_rel_change_pct",
+     "timepoint_wk": 26,
+     "value": -23.8,
+     "sd": null,
+     "se": 9.5,
+     "ci95": null,
+     "n": 22,
+     "stat_type": "mean +/- SEM RELATIVE (percentage) change in 1H-MRS hepatic triglyceride content (triglyceride/water x 100) from baseline to 26 weeks, intention-to-treat with LOCF. Dispersion recorded as SE per the Statistical Analyses statement 'All results are presented as means +/- standard error of the mean'.",
+     "est_from_figure": false,
+     "source": "Abstract, p.882 and Results 'Intention-to-treat Analysis', p.885 ('An important reduction in liver fat content was observed in the exenatide group (-23.8 +/- 9.5%) versus the reference group (+12.5 +/- 9.6%), which was highly significant (p = 0.007; Figure 2)'); also Figure 2, p.887"
+    },
+    {
+     "variable": "weight_change_kg",
+     "timepoint_wk": 26,
+     "value": -5.5,
+     "sd": null,
+     "se": 1.2,
+     "ci95": null,
+     "n": 22,
+     "stat_type": "mean +/- SEM within-arm weight change (kg) at 26 weeks, ITT",
+     "est_from_figure": false,
+     "source": "Abstract, p.882 and the numeric label printed inside the Figure 2 'Weight change at 6 months' panel, p.887 ('-5.5 +/- 1.2 kg')"
+    },
+    {
+     "variable": "weight_change_pct",
+     "timepoint_wk": 26,
+     "value": -5.3,
+     "sd": null,
+     "se": 1.0,
+     "ci95": null,
+     "n": 22,
+     "stat_type": "mean +/- SEM within-arm percentage weight change at 26 weeks, ITT",
+     "est_from_figure": false,
+     "source": "Results 'Intention-to-treat Analysis', p.885 ('Exenatide induced significant weight loss (-5.3 +/- 1.0%) compared with reference treatment (-0.2 +/- 0.8%; p = 0.0004 for the difference between groups)')"
+    },
+    {
+     "variable": "hba1c_change_pct",
+     "timepoint_wk": 26,
+     "value": -0.7,
+     "sd": null,
+     "se": 0.3,
+     "ci95": null,
+     "n": 22,
+     "stat_type": "mean +/- SEM within-arm change in HbA1c (%) at 26 weeks, ITT; p = 0.0008 for the time effect overall and p = 0.29 for the between-group difference",
+     "est_from_figure": false,
+     "source": "Abstract, p.882 and Results 'Intention-to-treat Analysis', p.885 ('a similar improvement in HbA1c in each group (-0.7 +/- 0.3 vs. -0.7 +/- 0.4%)'); also Figure 2, p.887"
+    }
+   ]
+  },
+  {
+   "arm_label": "Reference treatment (guideline-directed intensification)",
+   "drug": "glimepiride / sulphonylurea up-titration, then bedtime insulin glargine if needed (on continuing metformin)",
+   "drug_class": "standard care",
+   "is_placebo": false,
+   "dose_value": null,
+   "dose_unit": null,
+   "dose_freq": null,
+   "n_randomised": 22,
+   "n_analysed_liverfat": 22,
+   "outcomes": [
+    {
+     "variable": "liverfat_rel_change_pct",
+     "timepoint_wk": 26,
+     "value": 12.5,
+     "sd": null,
+     "se": 9.6,
+     "ci95": null,
+     "n": 22,
+     "stat_type": "mean +/- SEM RELATIVE (percentage) change in 1H-MRS hepatic triglyceride content from baseline to 26 weeks, ITT with LOCF. Printed as '+12.5 +/- 9.6%', i.e. liver fat INCREASED in this arm.",
+     "est_from_figure": false,
+     "source": "Abstract, p.882 and Results 'Intention-to-treat Analysis', p.885; also Figure 2, p.887"
+    },
+    {
+     "variable": "weight_change_kg",
+     "timepoint_wk": 26,
+     "value": -0.2,
+     "sd": null,
+     "se": 0.8,
+     "ci95": null,
+     "n": 22,
+     "stat_type": "mean +/- SEM within-arm weight change (kg) at 26 weeks, ITT",
+     "est_from_figure": false,
+     "source": "Abstract, p.882 and the numeric label printed inside the Figure 2 'Weight change at 6 months' panel, p.887 ('-0.2 +/- 0.8')"
+    },
+    {
+     "variable": "weight_change_pct",
+     "timepoint_wk": 26,
+     "value": -0.2,
+     "sd": null,
+     "se": 0.8,
+     "ci95": null,
+     "n": 22,
+     "stat_type": "mean +/- SEM within-arm percentage weight change at 26 weeks, ITT",
+     "est_from_figure": false,
+     "source": "Results 'Intention-to-treat Analysis', p.885"
+    },
+    {
+     "variable": "hba1c_change_pct",
+     "timepoint_wk": 26,
+     "value": -0.7,
+     "sd": null,
+     "se": 0.4,
+     "ci95": null,
+     "n": 22,
+     "stat_type": "mean +/- SEM within-arm change in HbA1c (%) at 26 weeks, ITT; p = 0.0008 for the overall time effect, p = 0.29 between groups",
+     "est_from_figure": false,
+     "source": "Abstract, p.882 and Results 'Intention-to-treat Analysis', p.885; also Figure 2, p.887"
+    }
+   ]
+  }
+ ]
+}

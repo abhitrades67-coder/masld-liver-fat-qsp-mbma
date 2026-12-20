@@ -1,0 +1,122 @@
+{
+ "trial_id": "lira-sita-smits-2016",
+ "trial_name": "Twelve-week liraglutide or sitagliptin vs placebo on hepatic steatosis in type 2 diabetes (Smits 2016)",
+ "first_author": "Smits MM",
+ "year": 2016,
+ "journal": "Diabetologia",
+ "doi": "10.1007/s00125-016-4100-7",
+ "pmid": null,
+ "arms": [
+  {
+   "arm_label": "Liraglutide 1.8 mg OD",
+   "drug": "liraglutide",
+   "drug_class": "GLP-1R agonist",
+   "is_placebo": false,
+   "dose_value": 1.8,
+   "dose_unit": "mg",
+   "dose_freq": "OD",
+   "n_randomised": 17,
+   "n_analysed_liverfat": 17,
+   "outcomes": [
+    {
+     "variable": "liverfat_rel_change_pct",
+     "timepoint_wk": 12,
+     "value": -10.0,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 17,
+     "stat_type": "within-group relative reduction in 1H-MRS hepatic fat from baseline (%)",
+     "est_from_figure": false,
+     "source": "Abstract p.2588 and Results text p.2590 ('Liraglutide reduced steatosis by 10% (20.9+/-3.4% to 18.8+/-3.3%)')"
+    },
+    {
+     "variable": "liverfat_endpoint_value",
+     "timepoint_wk": 12,
+     "value": 18.8,
+     "sd": null,
+     "se": 3.3,
+     "ci95": null,
+     "n": 17,
+     "stat_type": "mean (SEM) week-12 1H-MRS hepatic fat content (%)",
+     "est_from_figure": false,
+     "source": "Table 1, p.2591"
+    }
+   ]
+  },
+  {
+   "arm_label": "Sitagliptin 100 mg OD",
+   "drug": "sitagliptin",
+   "drug_class": "DPP-4 inhibitor",
+   "is_placebo": false,
+   "dose_value": 100,
+   "dose_unit": "mg",
+   "dose_freq": "OD",
+   "n_randomised": 18,
+   "n_analysed_liverfat": 17,
+   "outcomes": [
+    {
+     "variable": "liverfat_rel_change_pct",
+     "timepoint_wk": 12,
+     "value": -12.1,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 17,
+     "stat_type": "within-group relative reduction in 1H-MRS hepatic fat from baseline (%)",
+     "est_from_figure": false,
+     "source": "Abstract p.2588 and Results text p.2590 ('sitagliptin reduced steatosis by 12.1% (23.9+/-3.0% to 21.0+/-2.7%)')"
+    },
+    {
+     "variable": "liverfat_endpoint_value",
+     "timepoint_wk": 12,
+     "value": 21.0,
+     "sd": null,
+     "se": 2.7,
+     "ci95": null,
+     "n": 17,
+     "stat_type": "mean (SEM) week-12 1H-MRS hepatic fat content (%)",
+     "est_from_figure": false,
+     "source": "Table 1, p.2591"
+    }
+   ]
+  },
+  {
+   "arm_label": "Placebo",
+   "drug": "placebo",
+   "drug_class": "placebo",
+   "is_placebo": true,
+   "dose_value": null,
+   "dose_unit": null,
+   "dose_freq": "OD (evening)",
+   "n_randomised": 17,
+   "n_analysed_liverfat": 17,
+   "outcomes": [
+    {
+     "variable": "liverfat_rel_change_pct",
+     "timepoint_wk": 12,
+     "value": -9.5,
+     "sd": null,
+     "se": null,
+     "ci95": null,
+     "n": 17,
+     "stat_type": "within-group relative reduction in 1H-MRS hepatic fat from baseline (%)",
+     "est_from_figure": false,
+     "source": "Abstract p.2588 and Results text p.2590 ('placebo lessened it by 9.5% (18.7+/-2.7% to 16.9+/-2.7%)')"
+    },
+    {
+     "variable": "liverfat_endpoint_value",
+     "timepoint_wk": 12,
+     "value": 16.9,
+     "sd": null,
+     "se": 2.7,
+     "ci95": null,
+     "n": 17,
+     "stat_type": "mean (SEM) week-12 1H-MRS hepatic fat content (%)",
+     "est_from_figure": false,
+     "source": "Table 1, p.2591"
+    }
+   ]
+  }
+ ]
+}
