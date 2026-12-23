@@ -1,12 +1,15 @@
 ## Derived response curves from a fitted posterior: single-receptor exposure-response,
-## the equal-weight-loss counterfactual, and the potency-balance surface.
+## the equal-weight-loss counterfactual, the potency-balance surface, and the predicted
+## time course of one regimen of each agonist.
 ##
 ## Rscript R/08_curves.R --tag _primary [--draws 400]
 ##
-## All three are evaluated on synthetic single-arm designs rather than on trial arms, so
-## they read the fitted model rather than any one trial. Every counterfactual is placed on
-## the albumin-bound scale, which is the scale the glucagon-carrying co-agonists sit on, so
-## the cross-class offset is switched off.
+## The first three are evaluated on synthetic single-arm designs rather than on trial arms,
+## so they read the fitted model rather than any one trial. Every counterfactual is placed
+## on the albumin-bound scale, which is the scale the glucagon-carrying co-agonists sit on,
+## so the cross-class offset is switched off. The time courses use the exposure, the
+## albumin class and the titration period of a regimen in the dataset, on the same
+## reference population.
 
 source(file.path(dirname(sub("--file=", "",
   grep("--file=", commandArgs(FALSE), value = TRUE)[1])), "setup.R"))
@@ -175,4 +178,72 @@ write.csv(bs, file.path(RES_R, sprintf("balance_surface%s.csv", tag)), row.names
 best <- bs[which.min(bs$liverfat_rel_pct), ]
 cat(sprintf("\nbalance surface: %d grid points; best liver-fat %.1f%% at potency shares GLP-1R %.2f / GIPR %.2f / GCGR %.2f\n",
             n, best$liverfat_rel_pct, best$share_GLP1R, best$share_GIPR, best$share_GCGR))
+
+## ------------------------------------------------------------ 4. predicted time courses
+## One regimen per agonist: the arm with the longest randomised treatment in the dataset,
+## at the highest exposure where several arms share that duration. Each is simulated to
+## the end of that treatment and no further, so no curve leaves the period the drug was
+## studied over. Baseline liver fat, the proportion with type 2 diabetes and the imaging
+## method are those of the other curves; the exposure, the albumin class and the titration
+## period are those of the regimen. No background weight loss is added.
+D <- read_analysis()
+A <- D$arms
+G <- D$eng[match(A$arm_id, D$eng$arm_id), ]
+Mx <- cbind(num(G$M_GLP1R), num(G$M_GIPR), num(G$M_GCGR))
+Mx[is.na(Mx)] <- 0.0
+engaged <- which(rowSums(Mx) > 0)
+pick <- vapply(split(engaged, as.character(A$drug[engaged])), function(ix) {
+  dur <- num(A$duration_wk[ix])
+  ix <- ix[dur == max(dur)]
+  ix[which.max(num(G$cavg_nm[ix]))]
+}, integer(1))
+freq_words <- c(QW = "once weekly", OD = "once daily", QD = "once daily",
+                BID = "twice daily")
+fq <- toupper(as.character(A$dose_freq[pick]))
+stopifnot(all(fq %in% names(freq_words)))
+unit <- sub("^ug$", "\u00b5g", as.character(A$dose_unit[pick]))
+regimen <- sprintf("%s %s %s %s", names(pick),
+                   format(num(A$dose_value[pick]), drop0trailing = TRUE, trim = TRUE),
+                   unit, freq_words[fq])
+dur <- num(A$duration_wk[pick])
+np <- length(pick)
+dtc <- list(
+  t_obs_lf = dur, t_obs_wt = dur,
+  titration_wk = ifelse(fq == "QW", 8.0, 4.0),
+  M = Mx[pick, , drop = FALSE],
+  nonacyl = as.numeric(as.character(G$albumin_class[pick]) %in%
+                         c("non_acylated", "fc_fusion")),
+  is_placebo = rep(FALSE, np), trial_idx = rep(1L, np), bl_liverfat = rep(18.0, np),
+  t2d_frac = rep(0.5, np), is_mrs = rep(FALSE, np), n_trials = 1L, n_arms = np
+)
+dtc$cache <- qsp_cache(dtc)
+weeks <- seq(0, max(dur), by = 1)
+wi <- round(weeks / dtc$cache$dt) + 1L
+stopifnot(isTRUE(all.equal(dtc$cache$grid[wi], weeks)))
+lf <- array(NA_real_, c(length(weeks), np, length(thetas))); wt <- lf
+for (k in seq_along(thetas)) {
+  s <- qsp_simulate(thetas[[k]], dtc, dw_placebo = 0.0, return_paths = TRUE)
+  lf[, , k] <- 100.0 * (s$L[wi, , drop = FALSE] - 1.0)
+  wt[, , k] <- 100.0 * (s$W[wi, , drop = FALSE] - 1.0)
+}
+q3 <- function(a, p) apply(a, c(1, 2), quantile, p, names = FALSE)
+tc <- do.call(rbind, lapply(seq_len(np), function(j) {
+  keep <- weeks <= dur[j]
+  data.frame(drug = names(pick)[j], regimen = regimen[j], duration_wk = dur[j],
+             cavg_nm = num(G$cavg_nm[pick[j]]), titration_wk = dtc$titration_wk[j],
+             baseline_liverfat_pct = dtc$bl_liverfat[j], t2d_frac = dtc$t2d_frac[j],
+             week = weeks[keep],
+             liverfat_rel_pct = q3(lf, 0.5)[keep, j],
+             liverfat_lo = q3(lf, 0.025)[keep, j], liverfat_hi = q3(lf, 0.975)[keep, j],
+             weight_pct = q3(wt, 0.5)[keep, j],
+             weight_lo = q3(wt, 0.025)[keep, j], weight_hi = q3(wt, 0.975)[keep, j],
+             stringsAsFactors = FALSE)
+}))
+write.csv(tc, file.path(RES_R, sprintf("predicted_timecourse%s.csv", tag)),
+          row.names = FALSE)
+for (j in seq_len(np)) {
+  e <- tc[tc$drug == names(pick)[j] & tc$week == dur[j], ]
+  cat(sprintf("  time course %-34s to week %2.0f: liver fat %6.1f%%  weight %6.1f%%\n",
+              regimen[j], dur[j], e$liverfat_rel_pct, e$weight_pct))
+}
 cat(sprintf("wrote %s\n", RES_R))

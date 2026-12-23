@@ -68,10 +68,10 @@ run <- function(label, script, args, log, env = character()) {
 ## The six refits behind the sensitivity table. Every row is only interpretable
 ## against a primary analysis built from the same arms.csv.
 HIGH_ROB <- paste(c(
-  "lira-pio-zhang-2020", "lira-postprandial-matikainen-2019", "lira-visceral-neeland-2021",
-  "sema-vs-diet-dusilova-2024", "surmount-j-kadowaki-2025", "lira-lcd-lapinska-2026",
-  "cotadutide-ph2b-nahra-2021", "exen-pio-sathyanarayana-2011", "exen-premix-wang-2020",
-  "lira-glargine-guo-2020", "lira-glargine-tang-2015", "samara-ajmera-2026",
+  "exen-pio-sathyanarayana-2011", "exen-premix-wang-2020", "lira-glargine-guo-2020",
+  "lira-glargine-tang-2015", "lira-lcd-lapinska-2026", "lira-pio-zhang-2020",
+  "lira-postprandial-matikainen-2019", "lira-visceral-neeland-2021", "samara-ajmera-2026",
+  "sema-vs-diet-dusilova-2024", "surmount-j-kadowaki-2025",
   "surpass3-mri-gastaldelli-2022"), collapse = ",")
 
 SCENARIOS <- list(
@@ -148,7 +148,7 @@ if (want("attribution"))
   run("attribution and mediation", "R/05_attribution.R",
       c("--tag", "_primary", "--rules", "all", "--draws", DRAWS), "run_attribution.log")
 if (want("curves"))
-  run("dose-response, counterfactual, balance surface", "R/08_curves.R",
+  run("dose-response, counterfactual, balance surface, time courses", "R/08_curves.R",
       c("--tag", "_primary", "--draws", DRAWS), "run_curves.log")
 if (want("basis"))
   run("receptor-potency bases on identical arm sets", "R/07_matched_basis.R",
@@ -171,6 +171,7 @@ expect <- c("posterior_summary_primary.csv", "posterior_summary_seed2.csv",
             "receptor_ranking_primary.csv", "mediation_by_drug_primary.csv",
             "attribution_by_arm_primary.csv", "dose_response_primary.csv",
             "matched_weight_counterfactual_primary.csv", "balance_surface_primary.csv",
+            "predicted_timecourse_primary.csv",
             "matched_basis_test_primary.csv",
             "validation_conclusion_stability_primary.csv",
             "validation_metrics_primary.csv",

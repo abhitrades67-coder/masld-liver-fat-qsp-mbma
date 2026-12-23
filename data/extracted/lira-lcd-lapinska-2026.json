@@ -1,6 +1,6 @@
 {
  "trial_id": "lira-lcd-lapinska-2026",
- "trial_name": "Liraglutide (titrated to 1.8 mg/day) plus low-calorie diet vs low-calorie diet alone for 12 weeks in people with obesity - mental-health secondary/exploratory analysis with 1H-MRS liver and muscle fat (Lapinska 2026)",
+ "trial_name": "Liraglutide (titrated to 1.8 mg/day) plus low-calorie diet vs low-calorie diet alone for 12 weeks in people with obesity, 1H-MRS liver fat (Lapinska 2026)",
  "first_author": "Lapinska L",
  "year": 2026,
  "journal": "Diabetes Obes Metab",
@@ -17,7 +17,60 @@
    "dose_freq": "OD",
    "n_randomised": 42,
    "n_analysed_liverfat": 33,
-   "outcomes": []
+   "outcomes": [
+    {
+     "variable": "liverfat_abs_change_pct_median",
+     "timepoint_wk": 12,
+     "value": -4.9,
+     "iqr": [
+      -8.2,
+      -2.35
+     ],
+     "n": 33,
+     "unit": "percentage points of liver fat",
+     "stat_type": "median (interquartile range)",
+     "source": "Table 1, p.6"
+    },
+    {
+     "variable": "liverfat_rel_change_pct_median",
+     "timepoint_wk": 12,
+     "value": -45.17,
+     "iqr": [
+      -55.63,
+      -30.71
+     ],
+     "n": 33,
+     "unit": "%",
+     "stat_type": "median (interquartile range)",
+     "source": "Supplementary Table S2"
+    },
+    {
+     "variable": "liverfat_endpoint_value_median",
+     "timepoint_wk": 12,
+     "value": 6.35,
+     "iqr": [
+      3.15,
+      8.55
+     ],
+     "n": 33,
+     "unit": "% liver fat",
+     "stat_type": "median (interquartile range)",
+     "source": "Table 1, p.6; Supplementary Table S2"
+    },
+    {
+     "variable": "weight_loss_pct_median",
+     "timepoint_wk": 12,
+     "value": 9.34,
+     "iqr": [
+      5.71,
+      11.88
+     ],
+     "n": 33,
+     "unit": "% of body weight lost",
+     "stat_type": "median (interquartile range)",
+     "source": "Results section 3.2, p.4"
+    }
+   ]
   },
   {
    "arm_label": "Low-calorie diet alone (LCD)",
@@ -29,7 +82,60 @@
    "dose_freq": null,
    "n_randomised": 42,
    "n_analysed_liverfat": 34,
-   "outcomes": []
+   "outcomes": [
+    {
+     "variable": "liverfat_abs_change_pct_median",
+     "timepoint_wk": 12,
+     "value": -1.8,
+     "iqr": [
+      -4.5,
+      -0.4
+     ],
+     "n": 34,
+     "unit": "percentage points of liver fat",
+     "stat_type": "median (interquartile range)",
+     "source": "Table 1, p.6"
+    },
+    {
+     "variable": "liverfat_rel_change_pct_median",
+     "timepoint_wk": 12,
+     "value": -30.14,
+     "iqr": [
+      -49.65,
+      -5.62
+     ],
+     "n": 34,
+     "unit": "%",
+     "stat_type": "median (interquartile range)",
+     "source": "Supplementary Table S2"
+    },
+    {
+     "variable": "liverfat_endpoint_value_median",
+     "timepoint_wk": 12,
+     "value": 3.3,
+     "iqr": [
+      2.5,
+      6.5
+     ],
+     "n": 34,
+     "unit": "% liver fat",
+     "stat_type": "median (interquartile range)",
+     "source": "Table 1, p.6; Supplementary Table S2"
+    },
+    {
+     "variable": "weight_loss_pct_median",
+     "timepoint_wk": 12,
+     "value": 6.82,
+     "iqr": [
+      4.17,
+      9.52
+     ],
+     "n": 34,
+     "unit": "% of body weight lost",
+     "stat_type": "median (interquartile range)",
+     "source": "Results section 3.2, p.4"
+    }
+   ]
   }
  ]
 }

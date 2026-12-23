@@ -65,78 +65,6 @@
      "stat_type": "mean absolute change in bodyweight, kg (SD)",
      "est_from_figure": false,
      "source": "Table 2, p.600"
-    },
-    {
-     "variable": "bmi_change",
-     "timepoint_wk": 36,
-     "value": -2.46,
-     "sd": 2.01,
-     "se": null,
-     "ci95": null,
-     "n": 73,
-     "stat_type": "mean absolute change in BMI, kg/m2 (SD)",
-     "est_from_figure": false,
-     "source": "Table 2, p.600"
-    },
-    {
-     "variable": "waist_change_cm",
-     "timepoint_wk": 36,
-     "value": -7.4,
-     "sd": 6.82,
-     "se": null,
-     "ci95": null,
-     "n": 73,
-     "stat_type": "mean absolute change in waist circumference, cm (SD)",
-     "est_from_figure": false,
-     "source": "Table 2, p.600"
-    },
-    {
-     "variable": "visceral_fat_change_pct",
-     "timepoint_wk": 36,
-     "value": -12.49,
-     "sd": 9.3,
-     "se": null,
-     "ci95": null,
-     "n": 73,
-     "stat_type": "mean relative % change in visceral adipose tissue (SD) - PRIMARY ENDPOINT",
-     "est_from_figure": false,
-     "source": "Table 2, p.600 and Results text, p.601"
-    },
-    {
-     "variable": "fasting_glucose_change",
-     "timepoint_wk": 36,
-     "value": -6.49,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 73,
-     "stat_type": "estimated mean absolute change in fasting blood glucose, mg/dL (no dispersion printed)",
-     "est_from_figure": false,
-     "source": "Table 3, p.601"
-    },
-    {
-     "variable": "insulin_change",
-     "timepoint_wk": 36,
-     "value": 0.75,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 73,
-     "stat_type": "estimated mean absolute change in fasting insulin, mIU/L (no dispersion printed)",
-     "est_from_figure": false,
-     "source": "Table 3, p.601"
-    },
-    {
-     "variable": "homa_ir_change",
-     "timepoint_wk": 36,
-     "value": -0.15,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 73,
-     "stat_type": "estimated mean absolute change in HOMA-IR (no dispersion printed)",
-     "est_from_figure": false,
-     "source": "Table 3, p.601"
     }
    ]
   },
@@ -159,7 +87,7 @@
      "se": null,
      "ci95": null,
      "n": 55,
-     "stat_type": "mean relative % change in liver fat from baseline (SD) - liver fat INCREASED on placebo",
+     "stat_type": "mean relative % change in liver fat from baseline (SD)",
      "est_from_figure": false,
      "source": "Table 2, p.600"
     },
@@ -198,78 +126,6 @@
      "stat_type": "mean absolute change in bodyweight, kg (SD)",
      "est_from_figure": false,
      "source": "Table 2, p.600"
-    },
-    {
-     "variable": "bmi_change",
-     "timepoint_wk": 36,
-     "value": -0.43,
-     "sd": 1.86,
-     "se": null,
-     "ci95": null,
-     "n": 55,
-     "stat_type": "mean absolute change in BMI, kg/m2 (SD)",
-     "est_from_figure": false,
-     "source": "Table 2, p.600"
-    },
-    {
-     "variable": "waist_change_cm",
-     "timepoint_wk": 36,
-     "value": -4.6,
-     "sd": 6.69,
-     "se": null,
-     "ci95": null,
-     "n": 55,
-     "stat_type": "mean absolute change in waist circumference, cm (SD)",
-     "est_from_figure": false,
-     "source": "Table 2, p.600"
-    },
-    {
-     "variable": "visceral_fat_change_pct",
-     "timepoint_wk": 36,
-     "value": -1.63,
-     "sd": 12.3,
-     "se": null,
-     "ci95": null,
-     "n": 55,
-     "stat_type": "mean relative % change in visceral adipose tissue (SD) - PRIMARY ENDPOINT comparator",
-     "est_from_figure": false,
-     "source": "Table 2, p.600 and Results text, p.601"
-    },
-    {
-     "variable": "fasting_glucose_change",
-     "timepoint_wk": 36,
-     "value": -0.22,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 55,
-     "stat_type": "estimated mean absolute change in fasting blood glucose, mg/dL (no dispersion printed)",
-     "est_from_figure": false,
-     "source": "Table 3, p.601"
-    },
-    {
-     "variable": "insulin_change",
-     "timepoint_wk": 36,
-     "value": -1.48,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 55,
-     "stat_type": "estimated mean absolute change in fasting insulin, mIU/L (no dispersion printed). NOTE: the matching relative change in Table 3 is +7.73%, opposite in sign.",
-     "est_from_figure": false,
-     "source": "Table 3, p.601"
-    },
-    {
-     "variable": "homa_ir_change",
-     "timepoint_wk": 36,
-     "value": -0.69,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 55,
-     "stat_type": "estimated mean absolute change in HOMA-IR (no dispersion printed). NOTE: the matching relative change in Table 3 is +11.85%, opposite in sign.",
-     "est_from_figure": false,
-     "source": "Table 3, p.601"
     }
    ]
   }

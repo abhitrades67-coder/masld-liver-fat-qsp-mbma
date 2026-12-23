@@ -26,9 +26,9 @@
      "se": null,
      "ci95": null,
      "n": 32,
-     "stat_type": "mean (SD) 6-month 1H-MRS liver fat content, %; baseline was 15.7 (8.5). Liver fat DECREASED on liraglutide and increased on placebo; between-group P=.0006 from the mixed-effects model. No within-arm change value, relative change or treatment difference in fat-fraction units is printed anywhere.",
+     "stat_type": "mean (SD) 6-month 1H-MRS liver fat content, %; baseline 15.7 (8.5)",
      "est_from_figure": false,
-     "source": "Table 2, p.1801 (row 'Liver fat, %'); direction confirmed by Results text p.1803 ('Liver fat content decreased significantly in the liraglutide group compared with the placebo group (P = .0006 between groups)') and the Abstract p.1798"
+     "source": "Table 2, p.1801 (row 'Liver fat, %')"
     }
    ]
   },
@@ -51,7 +51,7 @@
      "se": null,
      "ci95": null,
      "n": 34,
-     "stat_type": "mean (SD) 6-month 1H-MRS liver fat content, %; baseline was 10.9 (5.8), i.e. liver fat INCREASED in the placebo arm while on continued high-dose insulin. No within-arm change value is printed.",
+     "stat_type": "mean (SD) 6-month 1H-MRS liver fat content, %; baseline 10.9 (5.8)",
      "est_from_figure": false,
      "source": "Table 2, p.1801 (row 'Liver fat, %')"
     }

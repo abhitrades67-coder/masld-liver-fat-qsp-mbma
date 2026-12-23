@@ -58,43 +58,52 @@
      "source": "Table 2, p.401"
     },
     {
-     "variable": "resp_liverfat_ge30pct_pct",
+     "variable": "liverfat_abs_change_pct",
      "timepoint_wk": 52,
-     "value": 66.94,
-     "sd": null,
-     "se": 7.39,
-     "ci95": null,
-     "n": null,
-     "unit": "% of participants with >=30% relative decrease in LFC",
-     "stat_type": "LS mean percentage (logistic regression)",
-     "est_from_figure": false,
-     "source": "Table 2, p.401"
+     "value": -2.98,
+     "n": 18,
+     "stat_type": "observed mean absolute change in liver fat (MRI-PDFF) from baseline to week 52 within the band of achieved body-weight reduction, MRI analysis set",
+     "est_from_figure": true,
+     "source": "Appendix Figure S8, p 25"
     },
     {
-     "variable": "resp_liverfat_normalisation_pct",
+     "variable": "liverfat_abs_change_pct",
      "timepoint_wk": 52,
-     "value": 22.06,
-     "sd": null,
-     "se": 6.39,
-     "ci95": null,
-     "n": null,
-     "unit": "% of participants reaching LFC <6%",
-     "stat_type": "LS mean percentage (logistic regression); post-hoc endpoint. Baseline value in this arm was 20.45 (SE 5.00)",
-     "est_from_figure": false,
-     "source": "Table 2, p.401"
+     "value": -8.22,
+     "n": 12,
+     "stat_type": "observed mean absolute change in liver fat (MRI-PDFF) from baseline to week 52 within the band of achieved body-weight reduction, MRI analysis set",
+     "est_from_figure": true,
+     "source": "Appendix Figure S8, p 25"
     },
     {
-     "variable": "visceral_fat_change_pct",
+     "variable": "liverfat_abs_change_pct",
      "timepoint_wk": 52,
-     "value": -16.33,
+     "value": -6.35,
+     "n": 12,
+     "stat_type": "observed mean absolute change in liver fat (MRI-PDFF) from baseline to week 52 within the band of achieved body-weight reduction, MRI analysis set",
+     "est_from_figure": true,
+     "source": "Appendix Figure S8, p 25"
+    },
+    {
+     "variable": "liverfat_abs_change_pct",
+     "timepoint_wk": 52,
+     "value": -8.69,
+     "n": 8,
+     "stat_type": "observed mean absolute change in liver fat (MRI-PDFF) from baseline to week 52 within the band of achieved body-weight reduction, MRI analysis set",
+     "est_from_figure": true,
+     "source": "Appendix Figure S8, p 25"
+    },
+    {
+     "variable": "weight_change_kg",
+     "timepoint_wk": 52,
+     "value": -7.8,
      "sd": null,
-     "se": 2.8,
+     "se": 0.9,
      "ci95": null,
-     "n": 45,
-     "unit": "% relative change in VAT volume",
-     "stat_type": "LS mean relative change from baseline (ANCOVA)",
+     "n": null,
+     "stat_type": "least-squares mean (SE) change from baseline at week 52 (MMRM), MRI analysis set; the n at week 52 is not shown in the source",
      "est_from_figure": false,
-     "source": "Table 2, p.401"
+     "source": "Appendix Table S6, p 11 (body weight, kg); footnote p 14"
     }
    ]
   },
@@ -149,43 +158,52 @@
      "source": "Table 2, p.401"
     },
     {
-     "variable": "resp_liverfat_ge30pct_pct",
+     "variable": "liverfat_abs_change_pct",
      "timepoint_wk": 52,
-     "value": 81.41,
-     "sd": null,
-     "se": 5.62,
-     "ci95": null,
-     "n": null,
-     "unit": "% of participants with >=30% relative decrease in LFC",
-     "stat_type": "LS mean percentage (logistic regression)",
-     "est_from_figure": false,
-     "source": "Table 2, p.401"
+     "value": -3.06,
+     "n": 8,
+     "stat_type": "observed mean absolute change in liver fat (MRI-PDFF) from baseline to week 52 within the band of achieved body-weight reduction, MRI analysis set",
+     "est_from_figure": true,
+     "source": "Appendix Figure S8, p 25"
     },
     {
-     "variable": "resp_liverfat_normalisation_pct",
+     "variable": "liverfat_abs_change_pct",
      "timepoint_wk": 52,
-     "value": 48.1,
-     "sd": null,
-     "se": 8.31,
-     "ci95": null,
-     "n": null,
-     "unit": "% of participants reaching LFC <6%",
-     "stat_type": "LS mean percentage (logistic regression); post-hoc endpoint. Baseline value in this arm was 18.00 (SE 4.47)",
-     "est_from_figure": false,
-     "source": "Table 2, p.401"
+     "value": -5.87,
+     "n": 14,
+     "stat_type": "observed mean absolute change in liver fat (MRI-PDFF) from baseline to week 52 within the band of achieved body-weight reduction, MRI analysis set",
+     "est_from_figure": true,
+     "source": "Appendix Figure S8, p 25"
     },
     {
-     "variable": "visceral_fat_change_pct",
+     "variable": "liverfat_abs_change_pct",
      "timepoint_wk": 52,
-     "value": -25.08,
+     "value": -10.14,
+     "n": 14,
+     "stat_type": "observed mean absolute change in liver fat (MRI-PDFF) from baseline to week 52 within the band of achieved body-weight reduction, MRI analysis set",
+     "est_from_figure": true,
+     "source": "Appendix Figure S8, p 25"
+    },
+    {
+     "variable": "liverfat_abs_change_pct",
+     "timepoint_wk": 52,
+     "value": -10.99,
+     "n": 13,
+     "stat_type": "observed mean absolute change in liver fat (MRI-PDFF) from baseline to week 52 within the band of achieved body-weight reduction, MRI analysis set",
+     "est_from_figure": true,
+     "source": "Appendix Figure S8, p 25"
+    },
+    {
+     "variable": "weight_change_kg",
+     "timepoint_wk": 52,
+     "value": -9.8,
      "sd": null,
-     "se": 2.66,
+     "se": 0.8,
      "ci95": null,
-     "n": 50,
-     "unit": "% relative change in VAT volume",
-     "stat_type": "LS mean relative change from baseline (ANCOVA)",
+     "n": null,
+     "stat_type": "least-squares mean (SE) change from baseline at week 52 (MMRM), MRI analysis set; the n at week 52 is not shown in the source",
      "est_from_figure": false,
-     "source": "Table 2, p.401"
+     "source": "Appendix Table S6, p 11 (body weight, kg); footnote p 14"
     }
    ]
   },
@@ -240,43 +258,52 @@
      "source": "Table 2, p.401"
     },
     {
-     "variable": "resp_liverfat_ge30pct_pct",
+     "variable": "liverfat_abs_change_pct",
      "timepoint_wk": 52,
-     "value": 78.77,
-     "sd": null,
-     "se": 5.97,
-     "ci95": null,
-     "n": null,
-     "unit": "% of participants with >=30% relative decrease in LFC",
-     "stat_type": "LS mean percentage (logistic regression)",
-     "est_from_figure": false,
-     "source": "Table 2, p.401"
+     "value": -5.08,
+     "n": 11,
+     "stat_type": "observed mean absolute change in liver fat (MRI-PDFF) from baseline to week 52 within the band of achieved body-weight reduction, MRI analysis set",
+     "est_from_figure": true,
+     "source": "Appendix Figure S8, p 25"
     },
     {
-     "variable": "resp_liverfat_normalisation_pct",
+     "variable": "liverfat_abs_change_pct",
      "timepoint_wk": 52,
-     "value": 40.26,
-     "sd": null,
-     "se": 7.76,
-     "ci95": null,
-     "n": null,
-     "unit": "% of participants reaching LFC <6%",
-     "stat_type": "LS mean percentage (logistic regression); post-hoc endpoint. Baseline value in this arm was 8.09 (SE 3.33)",
-     "est_from_figure": false,
-     "source": "Table 2, p.401"
+     "value": -8.3,
+     "n": 10,
+     "stat_type": "observed mean absolute change in liver fat (MRI-PDFF) from baseline to week 52 within the band of achieved body-weight reduction, MRI analysis set",
+     "est_from_figure": true,
+     "source": "Appendix Figure S8, p 25"
     },
     {
-     "variable": "visceral_fat_change_pct",
+     "variable": "liverfat_abs_change_pct",
      "timepoint_wk": 52,
-     "value": -23.95,
+     "value": -8.83,
+     "n": 15,
+     "stat_type": "observed mean absolute change in liver fat (MRI-PDFF) from baseline to week 52 within the band of achieved body-weight reduction, MRI analysis set",
+     "est_from_figure": true,
+     "source": "Appendix Figure S8, p 25"
+    },
+    {
+     "variable": "liverfat_abs_change_pct",
+     "timepoint_wk": 52,
+     "value": -9.35,
+     "n": 17,
+     "stat_type": "observed mean absolute change in liver fat (MRI-PDFF) from baseline to week 52 within the band of achieved body-weight reduction, MRI analysis set",
+     "est_from_figure": true,
+     "source": "Appendix Figure S8, p 25"
+    },
+    {
+     "variable": "weight_change_kg",
+     "timepoint_wk": 52,
+     "value": -11.2,
      "sd": null,
-     "se": 2.7,
+     "se": 0.9,
      "ci95": null,
-     "n": 48,
-     "unit": "% relative change in VAT volume",
-     "stat_type": "LS mean relative change from baseline (ANCOVA)",
+     "n": null,
+     "stat_type": "least-squares mean (SE) change from baseline at week 52 (MMRM), MRI analysis set; the n at week 52 is not shown in the source",
      "est_from_figure": false,
-     "source": "Table 2, p.401"
+     "source": "Appendix Table S6, p 11 (body weight, kg); footnote p 14"
     }
    ]
   },
@@ -285,8 +312,8 @@
    "drug": "insulin degludec",
    "drug_class": "basal insulin",
    "is_placebo": false,
-   "dose_value": 58.8,
-   "dose_unit": "U/day (mean actual daily dose at week 52; SD 39.1; 0.6 U/kg per day, SD 0.5)",
+   "dose_value": null,
+   "dose_unit": "U",
    "dose_freq": "QD",
    "n_randomised": 74,
    "n_analysed_liverfat": 50,
@@ -300,7 +327,7 @@
      "ci95": null,
      "n": 50,
      "unit": "PDFF percentage points",
-     "stat_type": "LS mean change from baseline (ANCOVA, individual-dose secondary model). NOTE: the primary pooled-dose ANCOVA model gives a slightly different insulin degludec estimate of -3.38 (SE 0.83) - see pooled_analysis.",
+     "stat_type": "LS mean change from baseline (ANCOVA, individual-dose model)",
      "est_from_figure": false,
      "source": "Table 2, p.401"
     },
@@ -331,43 +358,16 @@
      "source": "Table 2, p.401"
     },
     {
-     "variable": "resp_liverfat_ge30pct_pct",
+     "variable": "weight_change_kg",
      "timepoint_wk": 52,
-     "value": 32.12,
+     "value": 2.5,
      "sd": null,
-     "se": 7.19,
+     "se": 0.9,
      "ci95": null,
      "n": null,
-     "unit": "% of participants with >=30% relative decrease in LFC",
-     "stat_type": "LS mean percentage (logistic regression)",
+     "stat_type": "least-squares mean (SE) change from baseline at week 52 (MMRM), MRI analysis set; the n at week 52 is not shown in the source",
      "est_from_figure": false,
-     "source": "Table 2, p.401"
-    },
-    {
-     "variable": "resp_liverfat_normalisation_pct",
-     "timepoint_wk": 52,
-     "value": 21.24,
-     "sd": null,
-     "se": 6.43,
-     "ci95": null,
-     "n": null,
-     "unit": "% of participants reaching LFC <6%",
-     "stat_type": "LS mean percentage (logistic regression); post-hoc endpoint. Baseline value in this arm was 13.01 (SE 3.97)",
-     "est_from_figure": false,
-     "source": "Table 2, p.401"
-    },
-    {
-     "variable": "visceral_fat_change_pct",
-     "timepoint_wk": 52,
-     "value": 8.12,
-     "sd": null,
-     "se": 2.72,
-     "ci95": null,
-     "n": 48,
-     "unit": "% relative change in VAT volume (INCREASE)",
-     "stat_type": "LS mean relative change from baseline (ANCOVA)",
-     "est_from_figure": false,
-     "source": "Table 2, p.401"
+     "source": "Appendix Table S6, p 11 (body weight, kg); footnote p 14"
     }
    ]
   }

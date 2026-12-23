@@ -16,145 +16,31 @@
    "dose_unit": null,
    "dose_freq": "QW",
    "n_randomised": 74,
-   "n_analysed_liverfat": 69,
+   "n_analysed_liverfat": 63,
    "outcomes": [
     {
      "variable": "liverfat_rel_change_pct",
-     "timepoint_wk": 48,
-     "value": -5.71,
-     "sd": null,
-     "se": null,
-     "ci95": [
-      -12.7,
-      1.28
-     ],
-     "n": 69,
-     "stat_type": "LS mean % change from baseline (MMRM), planned maintenance treatment",
-     "est_from_figure": false,
-     "source": "ClinicalTrials.gov NCT04771273 results posting, secondary outcome 'Percent Change of Liver Fat Content ... - Planned Maintenance Treatment' (= Fig. S5D); identical values posted on EudraCT 2020-002723-11; paper Results text p.316 gives -5.7%"
-    },
-    {
-     "variable": "liverfat_abs_change_pct",
-     "timepoint_wk": 48,
-     "value": -1.61,
-     "sd": null,
-     "se": null,
-     "ci95": [
-      -3.04,
-      -0.19
-     ],
-     "n": 69,
-     "stat_type": "LS mean absolute change in MRI-PDFF (percentage points) from baseline (MMRM), planned maintenance treatment",
-     "est_from_figure": false,
-     "source": "ClinicalTrials.gov NCT04771273 results posting, secondary outcome 'Absolute Change of Liver Fat Content ... - Planned Maintenance Treatment'; identical on EudraCT 2020-002723-11. Explicitly NOT reported in the paper ('absolute change (not reported here)', Methods p.313)"
-    },
-    {
-     "variable": "resp_liverfat_ge30pct_pct",
-     "timepoint_wk": 48,
-     "value": 13.5,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 74,
-     "stat_type": "% of participants with >=30% relative reduction in MRI-PDFF liver fat; missing imputed as non-response; planned maintenance treatment",
-     "est_from_figure": false,
-     "source": "ClinicalTrials.gov NCT04771273 results posting (= Fig. S5C); paper Results text p.316 gives 14%"
-    },
-    {
-     "variable": "fibrosis_improve_ge1_stage_pct",
-     "timepoint_wk": 48,
-     "value": 21.6,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 74,
-     "stat_type": "% of participants with >=1-stage decrease in fibrosis stage on biopsy; missing imputed as non-response; planned maintenance treatment",
-     "est_from_figure": false,
-     "source": "ClinicalTrials.gov NCT04771273 results posting (= Fig. S5A); paper Results text p.315 gives 22%"
-    },
-    {
-     "variable": "nas_change",
-     "timepoint_wk": 48,
-     "value": -0.2,
-     "sd": 1.5,
-     "se": null,
-     "ci95": null,
-     "n": 63,
-     "stat_type": "mean absolute change from baseline in NAFLD activity score (paired biopsies only), planned maintenance treatment",
-     "est_from_figure": false,
-     "source": "ClinicalTrials.gov NCT04771273 results posting (= Fig. S5B); paper Results text p.315 gives -0.2"
-    },
-    {
-     "variable": "alt_change_u_l",
      "timepoint_wk": 48,
      "value": -5.7,
      "sd": null,
      "se": null,
      "ci95": null,
-     "n": 64,
-     "stat_type": "mean absolute change from baseline (planned-treatment analysis)",
-     "est_from_figure": false,
-     "source": "Fig. 2A, p.316"
-    },
-    {
-     "variable": "ast_change_u_l",
-     "timepoint_wk": 48,
-     "value": -2.4,
-     "sd": null,
-     "se": null,
-     "ci95": null,
      "n": 63,
-     "stat_type": "mean absolute change from baseline (planned-treatment analysis)",
+     "stat_type": "adjusted (least-squares) mean percentage change from baseline (MMRM), planned treatment",
      "est_from_figure": false,
-     "source": "Fig. 2B, p.316"
-    },
-    {
-     "variable": "mash_resolution_pct",
-     "timepoint_wk": 48,
-     "value": 11.0,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 74,
-     "stat_type": "% with resolution of MASH (ballooning score 0, lobular inflammation 0-1, any steatosis); planned maintenance treatment",
-     "est_from_figure": false,
-     "source": "Results text p.316 (Fig. S6B)"
-    },
-    {
-     "variable": "mash_resolution_no_fibrosis_worsening_pct",
-     "timepoint_wk": 48,
-     "value": 5.0,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 74,
-     "stat_type": "% with MASH resolution PLUS >=2-point decrease in NAS (with >=1-point decrease in ballooning) and no worsening of fibrosis - a stricter composite than the usual 'MASH resolution without fibrosis worsening'",
-     "est_from_figure": false,
-     "source": "Results text p.316 (Fig. S6C)"
-    },
-    {
-     "variable": "fibrosis_improve_no_mash_worsening_pct",
-     "timepoint_wk": 48,
-     "value": 18.0,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 74,
-     "stat_type": "% with >=1-stage fibrosis improvement and no worsening of MASH (no increase in any NAS subscore); planned maintenance treatment",
-     "est_from_figure": false,
-     "source": "Results text p.316 (Fig. S6A)"
+     "source": "Supplementary Appendix Fig. S5D (value and N printed as data labels); value also in the main text"
     },
     {
      "variable": "weight_change_kg",
      "timepoint_wk": 48,
      "value": -0.6,
      "sd": 3.71,
-     "se": 0.4313,
+     "se": null,
      "ci95": null,
      "n": 74,
      "stat_type": "mean absolute change from baseline +/- SD, planned treatment",
      "est_from_figure": false,
-     "source": "NEJMoa2401755 Supplementary Appendix, Table S6 'Other Clinical Endpoints at Week 48', PLANNED-treatment block, 'Body weight - kg' row (mean baseline +/- SD and absolute change +/- SD). Not reported in the main paper, which gives weight only in Figure 3."
+     "source": "Supplementary Appendix, Table S6, body weight (kg), planned treatment"
     }
    ]
   },
@@ -167,7 +53,7 @@
    "dose_unit": "mg",
    "dose_freq": "QW",
    "n_randomised": 73,
-   "n_analysed_liverfat": 61,
+   "n_analysed_liverfat": 55,
    "outcomes": [
     {
      "variable": "liverfat_rel_change_pct",
@@ -175,101 +61,23 @@
      "value": -52.2,
      "sd": null,
      "se": null,
-     "ci95": [
-      -59.66,
-      -44.75
-     ],
-     "n": 61,
-     "stat_type": "LS mean % change from baseline (MMRM), planned maintenance treatment",
-     "est_from_figure": false,
-     "source": "ClinicalTrials.gov NCT04771273 results posting, secondary outcome 'Percent Change of Liver Fat Content ... - Planned Maintenance Treatment' (= Fig. S5D); identical values posted on EudraCT 2020-002723-11. Not given numerically in the paper (only the 6.0-mg and placebo values appear in the Results text)."
-    },
-    {
-     "variable": "liverfat_abs_change_pct",
-     "timepoint_wk": 48,
-     "value": -10.73,
-     "sd": null,
-     "se": null,
-     "ci95": [
-      -12.25,
-      -9.22
-     ],
-     "n": 61,
-     "stat_type": "LS mean absolute change in MRI-PDFF (percentage points) from baseline (MMRM), planned maintenance treatment",
-     "est_from_figure": false,
-     "source": "ClinicalTrials.gov NCT04771273 results posting, secondary outcome 'Absolute Change of Liver Fat Content ... - Planned Maintenance Treatment'; identical on EudraCT 2020-002723-11"
-    },
-    {
-     "variable": "resp_liverfat_ge30pct_pct",
-     "timepoint_wk": 48,
-     "value": 63.0,
-     "sd": null,
-     "se": null,
      "ci95": null,
-     "n": 73,
-     "stat_type": "% of participants with >=30% relative reduction in MRI-PDFF liver fat; missing imputed as non-response; planned maintenance treatment",
+     "n": 55,
+     "stat_type": "adjusted (least-squares) mean percentage change from baseline (MMRM), planned treatment",
      "est_from_figure": false,
-     "source": "ClinicalTrials.gov NCT04771273 results posting (= Fig. S5C); paper Results text p.316 gives 63%"
-    },
-    {
-     "variable": "fibrosis_improve_ge1_stage_pct",
-     "timepoint_wk": 48,
-     "value": 34.2,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 73,
-     "stat_type": "% of participants with >=1-stage decrease in fibrosis stage on biopsy; missing imputed as non-response; planned maintenance treatment",
-     "est_from_figure": false,
-     "source": "ClinicalTrials.gov NCT04771273 results posting (= Fig. S5A); paper Results text p.315 gives 34%"
-    },
-    {
-     "variable": "nas_change",
-     "timepoint_wk": 48,
-     "value": -2.8,
-     "sd": 1.8,
-     "se": null,
-     "ci95": null,
-     "n": 53,
-     "stat_type": "mean absolute change from baseline in NAFLD activity score (paired biopsies only), planned maintenance treatment",
-     "est_from_figure": false,
-     "source": "ClinicalTrials.gov NCT04771273 results posting (= Fig. S5B)"
-    },
-    {
-     "variable": "alt_change_u_l",
-     "timepoint_wk": 48,
-     "value": -35.4,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 54,
-     "stat_type": "mean absolute change from baseline (planned-treatment analysis)",
-     "est_from_figure": false,
-     "source": "Fig. 2A, p.316"
-    },
-    {
-     "variable": "ast_change_u_l",
-     "timepoint_wk": 48,
-     "value": -27.5,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 54,
-     "stat_type": "mean absolute change from baseline (planned-treatment analysis)",
-     "est_from_figure": false,
-     "source": "Fig. 2B, p.316"
+     "source": "Supplementary Appendix Fig. S5D (value and N printed as data labels); value also in the main text"
     },
     {
      "variable": "weight_change_kg",
      "timepoint_wk": 48,
      "value": -10.18,
      "sd": 6.89,
-     "se": 0.8064,
+     "se": null,
      "ci95": null,
      "n": 73,
      "stat_type": "mean absolute change from baseline +/- SD, planned treatment",
      "est_from_figure": false,
-     "source": "NEJMoa2401755 Supplementary Appendix, Table S6 'Other Clinical Endpoints at Week 48', PLANNED-treatment block, 'Body weight - kg' row (mean baseline +/- SD and absolute change +/- SD). Not reported in the main paper, which gives weight only in Figure 3."
+     "source": "Supplementary Appendix, Table S6, body weight (kg), planned treatment"
     }
    ]
   },
@@ -282,109 +90,31 @@
    "dose_unit": "mg",
    "dose_freq": "QW",
    "n_randomised": 73,
-   "n_analysed_liverfat": 64,
+   "n_analysed_liverfat": 57,
    "outcomes": [
     {
      "variable": "liverfat_rel_change_pct",
      "timepoint_wk": 48,
-     "value": -60.82,
-     "sd": null,
-     "se": null,
-     "ci95": [
-      -68.16,
-      -53.48
-     ],
-     "n": 64,
-     "stat_type": "LS mean % change from baseline (MMRM), planned maintenance treatment",
-     "est_from_figure": false,
-     "source": "ClinicalTrials.gov NCT04771273 results posting, secondary outcome 'Percent Change of Liver Fat Content ... - Planned Maintenance Treatment' (= Fig. S5D); identical values posted on EudraCT 2020-002723-11"
-    },
-    {
-     "variable": "liverfat_abs_change_pct",
-     "timepoint_wk": 48,
-     "value": -12.4,
-     "sd": null,
-     "se": null,
-     "ci95": [
-      -13.9,
-      -10.91
-     ],
-     "n": 64,
-     "stat_type": "LS mean absolute change in MRI-PDFF (percentage points) from baseline (MMRM), planned maintenance treatment",
-     "est_from_figure": false,
-     "source": "ClinicalTrials.gov NCT04771273 results posting, secondary outcome 'Absolute Change of Liver Fat Content ... - Planned Maintenance Treatment'; identical on EudraCT 2020-002723-11"
-    },
-    {
-     "variable": "resp_liverfat_ge30pct_pct",
-     "timepoint_wk": 48,
-     "value": 66.7,
+     "value": -60.8,
      "sd": null,
      "se": null,
      "ci95": null,
-     "n": 72,
-     "stat_type": "% of participants with >=30% relative reduction in MRI-PDFF liver fat; missing imputed as non-response; planned maintenance treatment",
+     "n": 57,
+     "stat_type": "adjusted (least-squares) mean percentage change from baseline (MMRM), planned treatment",
      "est_from_figure": false,
-     "source": "ClinicalTrials.gov NCT04771273 results posting (= Fig. S5C); paper Results text p.316 gives 67%"
-    },
-    {
-     "variable": "fibrosis_improve_ge1_stage_pct",
-     "timepoint_wk": 48,
-     "value": 36.1,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 72,
-     "stat_type": "% of participants with >=1-stage decrease in fibrosis stage on biopsy; missing imputed as non-response; planned maintenance treatment",
-     "est_from_figure": false,
-     "source": "ClinicalTrials.gov NCT04771273 results posting (= Fig. S5A); paper Results text p.315 gives 36%"
-    },
-    {
-     "variable": "nas_change",
-     "timepoint_wk": 48,
-     "value": -3.2,
-     "sd": 1.8,
-     "se": null,
-     "ci95": null,
-     "n": 55,
-     "stat_type": "mean absolute change from baseline in NAFLD activity score (paired biopsies only), planned maintenance treatment",
-     "est_from_figure": false,
-     "source": "ClinicalTrials.gov NCT04771273 results posting (= Fig. S5B)"
-    },
-    {
-     "variable": "alt_change_u_l",
-     "timepoint_wk": 48,
-     "value": -38.5,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 55,
-     "stat_type": "mean absolute change from baseline (planned-treatment analysis)",
-     "est_from_figure": false,
-     "source": "Fig. 2A, p.316"
-    },
-    {
-     "variable": "ast_change_u_l",
-     "timepoint_wk": 48,
-     "value": -28.3,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 55,
-     "stat_type": "mean absolute change from baseline (planned-treatment analysis)",
-     "est_from_figure": false,
-     "source": "Fig. 2B, p.316"
+     "source": "Supplementary Appendix Fig. S5D (value and N printed as data labels); value also in the main text"
     },
     {
      "variable": "weight_change_kg",
      "timepoint_wk": 48,
      "value": -12.93,
      "sd": 8.53,
-     "se": 0.9984,
+     "se": null,
      "ci95": null,
      "n": 73,
      "stat_type": "mean absolute change from baseline +/- SD, planned treatment",
      "est_from_figure": false,
-     "source": "NEJMoa2401755 Supplementary Appendix, Table S6 'Other Clinical Endpoints at Week 48', PLANNED-treatment block, 'Body weight - kg' row (mean baseline +/- SD and absolute change +/- SD). Not reported in the main paper, which gives weight only in Figure 3."
+     "source": "Supplementary Appendix, Table S6, body weight (kg), planned treatment"
     }
    ]
   },
@@ -397,145 +127,31 @@
    "dose_unit": "mg",
    "dose_freq": "QW",
    "n_randomised": 75,
-   "n_analysed_liverfat": 58,
+   "n_analysed_liverfat": 50,
    "outcomes": [
     {
      "variable": "liverfat_rel_change_pct",
      "timepoint_wk": 48,
-     "value": -61.97,
-     "sd": null,
-     "se": null,
-     "ci95": [
-      -69.78,
-      -54.16
-     ],
-     "n": 58,
-     "stat_type": "LS mean % change from baseline (MMRM), planned maintenance treatment",
-     "est_from_figure": false,
-     "source": "ClinicalTrials.gov NCT04771273 results posting, secondary outcome 'Percent Change of Liver Fat Content ... - Planned Maintenance Treatment' (= Fig. S5D); identical on EudraCT 2020-002723-11; paper Results text p.316 gives -62.0%"
-    },
-    {
-     "variable": "liverfat_abs_change_pct",
-     "timepoint_wk": 48,
-     "value": -12.48,
-     "sd": null,
-     "se": null,
-     "ci95": [
-      -14.06,
-      -10.89
-     ],
-     "n": 58,
-     "stat_type": "LS mean absolute change in MRI-PDFF (percentage points) from baseline (MMRM), planned maintenance treatment",
-     "est_from_figure": false,
-     "source": "ClinicalTrials.gov NCT04771273 results posting, secondary outcome 'Absolute Change of Liver Fat Content ... - Planned Maintenance Treatment'; identical on EudraCT 2020-002723-11"
-    },
-    {
-     "variable": "resp_liverfat_ge30pct_pct",
-     "timepoint_wk": 48,
-     "value": 56.8,
+     "value": -62.0,
      "sd": null,
      "se": null,
      "ci95": null,
-     "n": 74,
-     "stat_type": "% of participants with >=30% relative reduction in MRI-PDFF liver fat; missing imputed as non-response; planned maintenance treatment",
+     "n": 50,
+     "stat_type": "adjusted (least-squares) mean percentage change from baseline (MMRM), planned treatment",
      "est_from_figure": false,
-     "source": "ClinicalTrials.gov NCT04771273 results posting (= Fig. S5C); paper Results text p.316 gives 57%"
-    },
-    {
-     "variable": "fibrosis_improve_ge1_stage_pct",
-     "timepoint_wk": 48,
-     "value": 33.8,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 74,
-     "stat_type": "% of participants with >=1-stage decrease in fibrosis stage on biopsy; missing imputed as non-response; planned maintenance treatment",
-     "est_from_figure": false,
-     "source": "ClinicalTrials.gov NCT04771273 results posting (= Fig. S5A); paper Results text p.315 gives 34%"
-    },
-    {
-     "variable": "nas_change",
-     "timepoint_wk": 48,
-     "value": -3.3,
-     "sd": 1.9,
-     "se": null,
-     "ci95": null,
-     "n": 48,
-     "stat_type": "mean absolute change from baseline in NAFLD activity score (paired biopsies only), planned maintenance treatment",
-     "est_from_figure": false,
-     "source": "ClinicalTrials.gov NCT04771273 results posting (= Fig. S5B); paper Results text p.315 gives -3.3"
-    },
-    {
-     "variable": "alt_change_u_l",
-     "timepoint_wk": 48,
-     "value": -38.5,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 49,
-     "stat_type": "mean absolute change from baseline (planned-treatment analysis)",
-     "est_from_figure": false,
-     "source": "Fig. 2A, p.316 and Results text p.316"
-    },
-    {
-     "variable": "ast_change_u_l",
-     "timepoint_wk": 48,
-     "value": -32.2,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 49,
-     "stat_type": "mean absolute change from baseline (planned-treatment analysis)",
-     "est_from_figure": false,
-     "source": "Fig. 2B, p.316 and Results text p.316"
-    },
-    {
-     "variable": "mash_resolution_pct",
-     "timepoint_wk": 48,
-     "value": 49.0,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 74,
-     "stat_type": "% with resolution of MASH (ballooning score 0, lobular inflammation 0-1, any steatosis); planned maintenance treatment",
-     "est_from_figure": false,
-     "source": "Results text p.316 (Fig. S6B)"
-    },
-    {
-     "variable": "mash_resolution_no_fibrosis_worsening_pct",
-     "timepoint_wk": 48,
-     "value": 39.0,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 74,
-     "stat_type": "% with MASH resolution PLUS >=2-point decrease in NAS (with >=1-point decrease in ballooning) and no worsening of fibrosis - a stricter composite than the usual 'MASH resolution without fibrosis worsening'",
-     "est_from_figure": false,
-     "source": "Results text p.316 (Fig. S6C)"
-    },
-    {
-     "variable": "fibrosis_improve_no_mash_worsening_pct",
-     "timepoint_wk": 48,
-     "value": 32.0,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 74,
-     "stat_type": "% with >=1-stage fibrosis improvement and no worsening of MASH (no increase in any NAS subscore); planned maintenance treatment",
-     "est_from_figure": false,
-     "source": "Results text p.316 (Fig. S6A)"
+     "source": "Supplementary Appendix Fig. S5D (value and N printed as data labels); value also in the main text"
     },
     {
      "variable": "weight_change_kg",
      "timepoint_wk": 48,
      "value": -13.11,
      "sd": 9.68,
-     "se": 1.1178,
+     "se": null,
      "ci95": null,
      "n": 75,
      "stat_type": "mean absolute change from baseline +/- SD, planned treatment",
      "est_from_figure": false,
-     "source": "NEJMoa2401755 Supplementary Appendix, Table S6 'Other Clinical Endpoints at Week 48', PLANNED-treatment block, 'Body weight - kg' row (mean baseline +/- SD and absolute change +/- SD). Not reported in the main paper, which gives weight only in Figure 3."
+     "source": "Supplementary Appendix, Table S6, body weight (kg), planned treatment"
     }
    ]
   }

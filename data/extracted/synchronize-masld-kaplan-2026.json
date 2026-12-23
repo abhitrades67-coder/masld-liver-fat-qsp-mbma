@@ -16,7 +16,7 @@
    "dose_unit": null,
    "dose_freq": "QW",
    "n_randomised": 72,
-   "n_analysed_liverfat": 70,
+   "n_analysed_liverfat": 39,
    "outcomes": [
     {
      "variable": "liverfat_rel_change_pct",
@@ -24,47 +24,14 @@
      "value": -9.5,
      "sd": null,
      "se": null,
-     "ci95": null,
+     "ci95": [
+      -19.66,
+      0.76
+     ],
      "n": 39,
      "stat_type": "adjusted mean % change from baseline (MMRM), efficacy estimand",
      "est_from_figure": false,
-     "source": "Fig. 2d, p.2953 (value also in Results text, p.2950); n = number of participants at week 48 in the MMRM"
-    },
-    {
-     "variable": "resp_liverfat_ge30pct_pct",
-     "timepoint_wk": 48,
-     "value": 24.3,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 70,
-     "stat_type": "% with >=30% reduction in MRI-PDFF liver fat content (co-primary), efficacy estimand; 17/70 responders",
-     "est_from_figure": false,
-     "source": "Fig. 2a, p.2953; Results text p.2949"
-    },
-    {
-     "variable": "resp_liverfat_ge30pct_pct",
-     "timepoint_wk": 48,
-     "value": 28.6,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 70,
-     "stat_type": "% with >=30% reduction in MRI-PDFF liver fat content (co-primary), TREATMENT REGIMEN estimand; 20/70 responders",
-     "est_from_figure": false,
-     "source": "Fig. 2a, p.2953; Results text p.2949"
-    },
-    {
-     "variable": "resp_liverfat_normalisation_pct",
-     "timepoint_wk": 48,
-     "value": 5.7,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 70,
-     "stat_type": "% with liver fat content <5% at week 48, efficacy estimand; 4/70",
-     "est_from_figure": false,
-     "source": "Fig. 2c, p.2953; Results text p.2950"
+     "source": "Fig. 2d, p.2953; Results text, p.2950; 95% CI from the Source Data for Fig. 2"
     },
     {
      "variable": "weight_change_pct",
@@ -72,11 +39,14 @@
      "value": -1.0,
      "sd": null,
      "se": null,
-     "ci95": null,
+     "ci95": [
+      -2.8,
+      0.76
+     ],
      "n": 41,
      "stat_type": "mean % change in body weight from baseline (co-primary), efficacy estimand (MMRM)",
      "est_from_figure": false,
-     "source": "Fig. 2e, p.2953; Results text p.2950; n = participants at week 48 in the efficacy-estimand analysis"
+     "source": "Fig. 2e, p.2953; Results text, p.2950; 95% CI from the Source Data for Fig. 2"
     },
     {
      "variable": "weight_change_pct",
@@ -86,105 +56,9 @@
      "se": null,
      "ci95": null,
      "n": 70,
-     "stat_type": "mean % change in body weight from baseline (co-primary), TREATMENT REGIMEN estimand (ANCOVA)",
+     "stat_type": "mean % change in body weight from baseline (co-primary), treatment-regimen estimand (ANCOVA)",
      "est_from_figure": false,
      "source": "Fig. 2e, p.2953; Results text p.2950"
-    },
-    {
-     "variable": "alt_change_u_l",
-     "timepoint_wk": 48,
-     "value": -6.4,
-     "sd": 23.5,
-     "se": null,
-     "ci95": null,
-     "n": 40,
-     "stat_type": "mean absolute change from baseline, on-treatment observed (descriptive)",
-     "est_from_figure": false,
-     "source": "Fig. 3 legend footnote b, p.2954"
-    },
-    {
-     "variable": "ast_change_u_l",
-     "timepoint_wk": 48,
-     "value": -4.5,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": null,
-     "stat_type": "MMRM estimate of absolute change from baseline, on-treatment",
-     "est_from_figure": false,
-     "source": "Fig. 3 legend footnote c, p.2954"
-    },
-    {
-     "variable": "hba1c_change_pct",
-     "timepoint_wk": 48,
-     "value": -0.02,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 39,
-     "stat_type": "MMRM mean absolute change from baseline, on-treatment observed",
-     "est_from_figure": false,
-     "source": "Table 2, p.2955"
-    },
-    {
-     "variable": "waist_change_cm",
-     "timepoint_wk": 48,
-     "value": -1.9,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 39,
-     "stat_type": "MMRM mean absolute change from baseline, efficacy estimand",
-     "est_from_figure": false,
-     "source": "Table 2, p.2955"
-    },
-    {
-     "variable": "triglycerides_change",
-     "timepoint_wk": 48,
-     "value": 0.7,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 37,
-     "stat_type": "MMRM mean RELATIVE change from baseline, % (log-scale analysis), on-treatment observed",
-     "est_from_figure": false,
-     "source": "Table 2, p.2955"
-    },
-    {
-     "variable": "ldl_change",
-     "timepoint_wk": 48,
-     "value": -2.4,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 36,
-     "stat_type": "MMRM mean RELATIVE change from baseline, % (log-scale analysis), on-treatment observed",
-     "est_from_figure": false,
-     "source": "Table 2, p.2955"
-    },
-    {
-     "variable": "hdl_change",
-     "timepoint_wk": 48,
-     "value": 1.4,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 37,
-     "stat_type": "MMRM mean RELATIVE change from baseline, % (log-scale analysis), on-treatment observed",
-     "est_from_figure": false,
-     "source": "Table 2, p.2955"
-    },
-    {
-     "variable": "homa_ir_change",
-     "timepoint_wk": 48,
-     "value": -12.4,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 31,
-     "stat_type": "MMRM mean RELATIVE change from baseline, % (log-scale analysis), efficacy estimand; participants without background insulin",
-     "est_from_figure": false,
-     "source": "Table 2, p.2955"
     }
    ]
   },
@@ -197,7 +71,7 @@
    "dose_unit": "mg",
    "dose_freq": "QW",
    "n_randomised": 146,
-   "n_analysed_liverfat": 146,
+   "n_analysed_liverfat": 82,
    "outcomes": [
     {
      "variable": "liverfat_rel_change_pct",
@@ -205,47 +79,14 @@
      "value": -58.7,
      "sd": null,
      "se": null,
-     "ci95": null,
+     "ci95": [
+      -65.88,
+      -51.41
+     ],
      "n": 82,
      "stat_type": "adjusted mean % change from baseline (MMRM), efficacy estimand",
      "est_from_figure": false,
-     "source": "Fig. 2d, p.2953 (value and ETD also in Results text, p.2950); n = number of participants at week 48 in the MMRM"
-    },
-    {
-     "variable": "resp_liverfat_ge30pct_pct",
-     "timepoint_wk": 48,
-     "value": 84.2,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 146,
-     "stat_type": "% with >=30% reduction in MRI-PDFF liver fat content (co-primary), efficacy estimand; 123/146 responders",
-     "est_from_figure": false,
-     "source": "Fig. 2a, p.2953; Results text p.2949"
-    },
-    {
-     "variable": "resp_liverfat_ge30pct_pct",
-     "timepoint_wk": 48,
-     "value": 68.5,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 146,
-     "stat_type": "% with >=30% reduction in MRI-PDFF liver fat content (co-primary), TREATMENT REGIMEN estimand; 100/146 responders",
-     "est_from_figure": false,
-     "source": "Fig. 2a, p.2953; Results text p.2949"
-    },
-    {
-     "variable": "resp_liverfat_normalisation_pct",
-     "timepoint_wk": 48,
-     "value": 61.0,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 146,
-     "stat_type": "% with liver fat content <5% at week 48, efficacy estimand; 89/146",
-     "est_from_figure": false,
-     "source": "Fig. 2c, p.2953; Results text p.2950"
+     "source": "Fig. 2d, p.2953; Results text, p.2950; 95% CI from the Source Data for Fig. 2"
     },
     {
      "variable": "weight_change_pct",
@@ -253,11 +94,14 @@
      "value": -12.2,
      "sd": null,
      "se": null,
-     "ci95": null,
+     "ci95": [
+      -13.43,
+      -10.93
+     ],
      "n": 84,
      "stat_type": "mean % change in body weight from baseline (co-primary), efficacy estimand (MMRM)",
      "est_from_figure": false,
-     "source": "Fig. 2e, p.2953; Results text p.2950; n = participants at week 48 in the efficacy-estimand analysis"
+     "source": "Fig. 2e, p.2953; Results text, p.2950; 95% CI from the Source Data for Fig. 2"
     },
     {
      "variable": "weight_change_pct",
@@ -267,105 +111,9 @@
      "se": null,
      "ci95": null,
      "n": 146,
-     "stat_type": "mean % change in body weight from baseline (co-primary), TREATMENT REGIMEN estimand (ANCOVA)",
+     "stat_type": "mean % change in body weight from baseline (co-primary), treatment-regimen estimand (ANCOVA)",
      "est_from_figure": false,
      "source": "Fig. 2e, p.2953; Results text p.2950"
-    },
-    {
-     "variable": "alt_change_u_l",
-     "timepoint_wk": 48,
-     "value": -16.6,
-     "sd": 25.9,
-     "se": null,
-     "ci95": null,
-     "n": 86,
-     "stat_type": "mean absolute change from baseline, on-treatment observed (descriptive)",
-     "est_from_figure": false,
-     "source": "Fig. 3 legend footnote b, p.2954"
-    },
-    {
-     "variable": "ast_change_u_l",
-     "timepoint_wk": 48,
-     "value": -9.7,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": null,
-     "stat_type": "MMRM estimate of absolute change from baseline, on-treatment",
-     "est_from_figure": false,
-     "source": "Fig. 3 legend footnote c, p.2954"
-    },
-    {
-     "variable": "hba1c_change_pct",
-     "timepoint_wk": 48,
-     "value": -0.6,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 86,
-     "stat_type": "MMRM mean absolute change from baseline, on-treatment observed",
-     "est_from_figure": false,
-     "source": "Table 2, p.2955"
-    },
-    {
-     "variable": "waist_change_cm",
-     "timepoint_wk": 48,
-     "value": -11.1,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 84,
-     "stat_type": "MMRM mean absolute change from baseline, efficacy estimand",
-     "est_from_figure": false,
-     "source": "Table 2, p.2955"
-    },
-    {
-     "variable": "triglycerides_change",
-     "timepoint_wk": 48,
-     "value": -30.3,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 86,
-     "stat_type": "MMRM mean RELATIVE change from baseline, % (log-scale analysis), on-treatment observed",
-     "est_from_figure": false,
-     "source": "Table 2, p.2955"
-    },
-    {
-     "variable": "ldl_change",
-     "timepoint_wk": 48,
-     "value": -10.8,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 81,
-     "stat_type": "MMRM mean RELATIVE change from baseline, % (log-scale analysis), on-treatment observed",
-     "est_from_figure": false,
-     "source": "Table 2, p.2955"
-    },
-    {
-     "variable": "hdl_change",
-     "timepoint_wk": 48,
-     "value": 5.0,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 86,
-     "stat_type": "MMRM mean RELATIVE change from baseline, % (log-scale analysis), on-treatment observed",
-     "est_from_figure": false,
-     "source": "Table 2, p.2955"
-    },
-    {
-     "variable": "homa_ir_change",
-     "timepoint_wk": 48,
-     "value": -46.3,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 72,
-     "stat_type": "MMRM mean RELATIVE change from baseline, % (log-scale analysis), efficacy estimand; participants without background insulin",
-     "est_from_figure": false,
-     "source": "Table 2, p.2955"
     }
    ]
   }

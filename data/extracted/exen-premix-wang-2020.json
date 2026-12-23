@@ -32,19 +32,6 @@
      "source": "Table 2, p.6"
     },
     {
-     "variable": "liverfat_abs_change_pct",
-     "timepoint_wk": 24,
-     "value": -13.1,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 40,
-     "unit": "1H-MRS liver fat percentage points",
-     "stat_type": "mean change from baseline, READ BY EYE from the bar chart (the paper plots delta-LFC but prints no number)",
-     "est_from_figure": true,
-     "source": "Fig 3C, p.8 (y-axis 0 to -16, ticks every 2). Read is consistent with the Table 2 pre/post values of 22.96 -> 9.83. Down-weight accordingly."
-    },
-    {
      "variable": "weight_change_kg",
      "timepoint_wk": 24,
      "value": -3.55,
@@ -53,22 +40,9 @@
      "ci95": null,
      "n": 40,
      "unit": "kg",
-     "stat_type": "absolute weight lost after 24 weeks (stated explicitly in the Results text)",
+     "stat_type": "mean change in body weight after 24 weeks",
      "est_from_figure": false,
      "source": "Results text, p.5 (section 2.12.3); Table 2 pre/post values 68.08 (SD 9.28) -> 64.53 (SD 10.41) kg"
-    },
-    {
-     "variable": "hba1c_change_pct",
-     "timepoint_wk": 24,
-     "value": -1.4,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 40,
-     "unit": "% (absolute HbA1c percentage points)",
-     "stat_type": "mean change from baseline, READ BY EYE from the bar chart (the paper plots delta-HbA1c but prints no number)",
-     "est_from_figure": true,
-     "source": "Fig 2C, p.7 (y-axis 0 to -1.8, ticks every 0.2). Read is consistent with the Table 2 pre/post values of 8.43 -> 7.05%. Down-weight accordingly."
     }
    ]
   },
@@ -77,8 +51,8 @@
    "drug": "insulin lispro mix 25 (Humalog Mix25; 25% insulin lispro / 75% lispro protamine suspension)",
    "drug_class": "premixed insulin",
    "is_placebo": false,
-   "dose_value": 0.4,
-   "dose_unit": "IU/kg per day (starting dose, twice daily; subsequently titrated to target - final dose not reported)",
+   "dose_value": null,
+   "dose_unit": "IU",
    "dose_freq": "BID",
    "n_randomised": 46,
    "n_analysed_liverfat": 41,
@@ -97,19 +71,6 @@
      "source": "Table 2, p.6"
     },
     {
-     "variable": "liverfat_abs_change_pct",
-     "timepoint_wk": 24,
-     "value": -9.3,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 41,
-     "unit": "1H-MRS liver fat percentage points",
-     "stat_type": "mean change from baseline, READ BY EYE from the bar chart (the paper plots delta-LFC but prints no number)",
-     "est_from_figure": true,
-     "source": "Fig 3C, p.8 (y-axis 0 to -16, ticks every 2). Read is consistent with the Table 2 pre/post values of 22.77 -> 13.44. Down-weight accordingly."
-    },
-    {
      "variable": "weight_change_kg",
      "timepoint_wk": 24,
      "value": -1.66,
@@ -118,22 +79,9 @@
      "ci95": null,
      "n": 41,
      "unit": "kg",
-     "stat_type": "absolute weight lost after 24 weeks (stated explicitly in the Results text)",
+     "stat_type": "mean change in body weight after 24 weeks",
      "est_from_figure": false,
      "source": "Results text, p.5 (section 2.12.3); Table 2 pre/post values 64 (SD 6.39) -> 62.24 (SD 7.04) kg"
-    },
-    {
-     "variable": "hba1c_change_pct",
-     "timepoint_wk": 24,
-     "value": -1.0,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 41,
-     "unit": "% (absolute HbA1c percentage points)",
-     "stat_type": "mean change from baseline, READ BY EYE from the bar chart (the paper plots delta-HbA1c but prints no number)",
-     "est_from_figure": true,
-     "source": "Fig 2C, p.7 (y-axis 0 to -1.8, ticks every 0.2). Read is consistent with the Table 2 pre/post values of 8.41 -> 7.42%. Down-weight accordingly."
     }
    ]
   }

@@ -1,7 +1,7 @@
 // Inner loop of the QSP simulator.
 //
 // The sampler evaluates this a few hundred thousand times per fit, and in plain R the
-// cost is dominated by allocating a dozen 115-by-292 matrices per call. Written out
+// cost is dominated by allocating a dozen arm-by-time matrices per call. Written out
 // arm-by-arm in C++ there is no allocation at all inside the loop: each arm carries two
 // scalars of state and the time stepping is a scalar recursion.
 //

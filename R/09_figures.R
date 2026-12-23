@@ -71,6 +71,7 @@ mbd    <- rd(sprintf("mediation_by_drug%s.csv", tag))
 dr     <- rd(sprintf("dose_response%s.csv", tag))
 cf     <- rd(sprintf("matched_weight_counterfactual%s.csv", tag))
 bs     <- rd(sprintf("balance_surface%s.csv", tag))
+tcp    <- rd(sprintf("predicted_timecourse%s.csv", tag))
 mb     <- rd(sprintf("matched_basis_test%s.csv", tag))
 cat(sprintf("figures from posterior%s (%d draws)\n", tag, nrow(post)))
 
@@ -116,36 +117,40 @@ f1 <- local({
 save_fig(f1, "Figure_1", 6.3, 4.4)
 
 ## ------------------------------------------------------------------ Figure 2
-## Reported time courses, one trace per arm with more than one time point during
-## randomised treatment. A visit after the drug was stopped is not part of the response
-## the model describes, so it is not drawn.
+## Predicted time courses of liver fat and body weight, one regimen per agonist, from
+## R/08_curves.R. These are model predictions, not observed series: each panel ends at the
+## end of the longest treatment the drug was studied over. Panels follow the order of the
+## attribution figure, by weight-mediated share, so the two can be read together.
 f2 <- local({
-  tc <- tryCatch(read.csv(file.path(QSP_ROOT, "data", "analysis", "timecourse.csv"),
-                          stringsAsFactors = FALSE), error = function(e) NULL)
-  if (is.null(tc)) return(NULL)
-  ## timecourse.csv is long: one row per arm per variable per timepoint.
-  want <- c(liverfat_rel_change_pct = "Liver fat (%, relative)",
-            weight_change_pct = "Body weight (%)")
-  tc <- tc[tc$variable %in% names(want), ]
-  dur <- num(D$trials$duration_wk[match(tc$trial_id, D$trials$trial_id)])
-  tc <- tc[!is.finite(dur) | num(tc$timepoint_wk) <= dur, ]
-  long <- data.frame(arm_id = tc$arm_id, week = num(tc$timepoint_wk),
-                     value = num(tc$value),
-                     panel = unname(want[tc$variable]), stringsAsFactors = FALSE)
-  long <- long[is.finite(long$week) & is.finite(long$value), ]
-  keep <- names(which(tapply(long$week, paste(long$arm_id, long$panel), function(v)
-    length(unique(v)) > 1)))
-  long <- long[paste(long$arm_id, long$panel) %in% keep, ]
-  long$panel <- factor(long$panel, levels = unname(want))
-  ggplot(long, aes(week, value, group = arm_id)) +
+  if (is.null(tcp) || is.null(mbd)) return(NULL)
+  ord <- mbd$drug[order(-num(mbd$frac_mediated))]
+  stopifnot(setequal(ord, unique(tcp$drug)))
+  reg <- tcp$regimen[match(ord, tcp$drug)]
+  cap1 <- function(x) paste0(toupper(substring(x, 1, 1)), substring(x, 2))
+  SER <- c("Liver fat (relative change)", "Body weight")
+  long <- rbind(
+    data.frame(regimen = tcp$regimen, week = tcp$week, series = SER[1],
+               med = tcp$liverfat_rel_pct, lo = tcp$liverfat_lo, hi = tcp$liverfat_hi),
+    data.frame(regimen = tcp$regimen, week = tcp$week, series = SER[2],
+               med = tcp$weight_pct, lo = tcp$weight_lo, hi = tcp$weight_hi))
+  long$regimen <- factor(cap1(long$regimen), levels = cap1(reg))
+  long$series <- factor(long$series, levels = SER)
+  COL <- setNames(c(INK, RC[["GLP1R"]]), SER)
+  ggplot(long, aes(week, med, colour = series, fill = series, linetype = series)) +
     geom_hline(yintercept = 0, colour = AXISC, linewidth = 0.3) +
-    geom_line(colour = RC[["GLP1R"]], alpha = 0.45, linewidth = 0.4) +
-    geom_point(colour = RC[["GLP1R"]], alpha = 0.6, size = 0.7) +
-    facet_wrap(~panel, scales = "free_y") +
-    labs(x = "Weeks since randomisation", y = NULL) +
-    theme_qsp()
+    geom_ribbon(aes(ymin = lo, ymax = hi), alpha = 0.16, colour = NA) +
+    geom_line(linewidth = 0.6) +
+    facet_wrap(~regimen, ncol = 3) +
+    scale_colour_manual(values = COL) + scale_fill_manual(values = COL) +
+    scale_linetype_manual(values = setNames(c("solid", "42"), SER)) +
+    scale_x_continuous(breaks = seq(0, 72, by = 24), limits = c(0, max(tcp$week))) +
+    labs(x = "Weeks since randomisation",
+         y = "Predicted change from baseline (%)") +
+    theme_qsp() +
+    theme(legend.position = "top", panel.spacing = unit(9, "pt"),
+          strip.text = element_text(size = 7.6, colour = INK, hjust = 0))
 })
-if (!is.null(f2)) save_fig(f2, "Figure_2", 6.6, 3.0)
+if (!is.null(f2)) save_fig(f2, "Figure_2", 7.0, 6.0)
 
 ## ------------------------------------------------------------------ Figure 3
 ## Fitted exposure-response per receptor with 95% credible bands, one receptor varied at a
@@ -243,9 +248,10 @@ f6 <- local({
   s <- tryCatch(read.csv(file.path(QSP_ROOT, "data", "analysis", "subgroups.csv"),
                          stringsAsFactors = FALSE), error = function(e) NULL)
   if (is.null(s)) return(NULL)
-  s <- s[grepl("weight loss", s$subgroup, ignore.case = TRUE) &
+  s <- s[s$trial_id == "efino-vs-sema-ph2a-2023" &
+         grepl("weight loss", s$subgroup, ignore.case = TRUE) &
          s$variable == "liverfat_rel_change_pct", ]
-  if (!nrow(s)) { cat("  Figure 6 skipped: no weight-stratified subgroups\n"); return(NULL) }
+  if (!nrow(s)) { cat("  Figure 5 skipped: no weight-stratified subgroups\n"); return(NULL) }
   band <- function(x) {
     x <- tolower(as.character(x))
     ifelse(grepl("<=5|\u22645", x), "\u22645%",
@@ -255,7 +261,7 @@ f6 <- local({
   ord <- intersect(c("\u22645%", ">5-10%", ">10%"), unique(s$band))
   drugs <- intersect(c("efinopegdutide", "semaglutide"), unique(s$drug))
   if (length(drugs) < 2 || !length(ord)) {
-    cat("  Figure 6 skipped: incomplete strata\n"); return(NULL) }
+    cat("  Figure 5 skipped: incomplete strata\n"); return(NULL) }
   s <- s[s$drug %in% drugs & s$band %in% ord, ]
   s$band <- factor(s$band, levels = ord)
   s$drug <- factor(s$drug, levels = drugs)

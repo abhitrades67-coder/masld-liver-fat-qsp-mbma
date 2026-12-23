@@ -28,7 +28,7 @@
      "n": 17,
      "stat_type": "within-group relative reduction in 1H-MRS hepatic fat from baseline (%)",
      "est_from_figure": false,
-     "source": "Abstract p.2588 and Results text p.2590 ('Liraglutide reduced steatosis by 10% (20.9+/-3.4% to 18.8+/-3.3%)')"
+     "source": "Abstract p.2588; Results text p.2590"
     },
     {
      "variable": "liverfat_endpoint_value",
@@ -65,7 +65,7 @@
      "n": 17,
      "stat_type": "within-group relative reduction in 1H-MRS hepatic fat from baseline (%)",
      "est_from_figure": false,
-     "source": "Abstract p.2588 and Results text p.2590 ('sitagliptin reduced steatosis by 12.1% (23.9+/-3.0% to 21.0+/-2.7%)')"
+     "source": "Abstract p.2588; Results text p.2590"
     },
     {
      "variable": "liverfat_endpoint_value",
@@ -102,7 +102,7 @@
      "n": 17,
      "stat_type": "within-group relative reduction in 1H-MRS hepatic fat from baseline (%)",
      "est_from_figure": false,
-     "source": "Abstract p.2588 and Results text p.2590 ('placebo lessened it by 9.5% (18.7+/-2.7% to 16.9+/-2.7%)')"
+     "source": "Abstract p.2588; Results text p.2590"
     },
     {
      "variable": "liverfat_endpoint_value",

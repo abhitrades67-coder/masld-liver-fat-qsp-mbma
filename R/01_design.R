@@ -23,8 +23,8 @@ build_design <- function(arms, eng, trials,
 
   ## --- join ---------------------------------------------------------------------------
   ## Rule "albumin_class". The albumin class of each molecule is joined onto the design
-  ## frame so that the `nonacyl` indicator is set for the nine arms that need it (four
-  ## exenatide, five Fc-fusion). Without it every arm defaults to "acylated",
+  ## frame so that the `nonacyl` indicator is set for the arms that need it (exenatide and
+  ## the Fc-fusion agonists). Without it every arm defaults to "acylated",
   ## log_kappa_nonacyl cannot change any prediction, and its posterior returns its prior.
   keep <- c("arm_id", paste0("M_", RECEPTORS), "exposure_basis")
   if (has("albumin_class") && "albumin_class" %in% names(eng_table))
@@ -112,12 +112,11 @@ build_design <- function(arms, eng, trials,
   y_abs <- num(df$liverfat_abs_change_pct);  se_abs <- num(df$liverfat_abs_change_pct_se)
   y_end <- num(df$liverfat_endpoint_value);  se_end <- num(df$liverfat_endpoint_value_se)
 
-  ## Rule "placebo_corrected". PROXYMO's week-19 liver-fat value is a placebo-corrected
-  ## LS mean difference, as the extraction record states in its own stat_type field: the
-  ## within-arm relative change is not reported anywhere in the paper or the registry.
-  ## Fitting that number as a within-arm response while also using the trial's placebo arm
-  ## would subtract the placebo twice, so the arm-level value is withdrawn; the trial
-  ## keeps its weight observations and its placebo arm.
+  ## Rule "placebo_corrected". Where a report gives liver fat only as a placebo-corrected
+  ## difference, which the extraction record states in its stat_type field, fitting that
+  ## number as a within-arm response while also using the trial's placebo arm would
+  ## subtract the placebo twice. The arm-level value is then withdrawn, and the trial keeps
+  ## its weight observations and its placebo arm.
   placebo_corrected <- rep(FALSE, n_arms)
   if ("liverfat_rel_change_pct_ovr" %in% names(df)) {
     tagged <- grepl("placebo_cor", as.character(df$liverfat_rel_change_pct_ovr))

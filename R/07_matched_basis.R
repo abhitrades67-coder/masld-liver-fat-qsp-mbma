@@ -1,18 +1,16 @@
-## Refit under each receptor-potency basis over the SAME 115 arms.
+## Refit under each receptor-potency basis over the same arms.
 ##
 ## Rscript R/07_matched_basis.R [--steps 4000] [--rules all]
 ##
-## The matched-assay engagement tables carry 88 rows against the primary table's 115,
-## and build_design turns a missing engagement row into zero engagement. Joining them
-## directly would therefore turn 13 arms that carry receptor engagement in the primary
-## fit - liraglutide, semaglutide, exenatide and tirzepatide arms - into no-drug arms,
-## and the published and matched bases would be compared on different datasets.
+## build_design turns a missing engagement row into zero engagement. A saved table that
+## carried fewer rows than the primary table would therefore turn arms with receptor
+## engagement into no-drug arms, and the bases would be compared on different datasets.
 ##
-## What the matched basis actually changes is narrow and checkable: it rescales M_GCGR,
+## What the single-assay basis changes is narrow and checkable: it rescales M_GCGR,
 ## and nothing else, by one constant factor per drug. That factor is recovered here from
 ## the arms the saved tables and the primary table have in common, asserted to be constant
-## within each drug, and then applied to all 115 arms. No pharmacology is re-derived, and
-## every convention ends up on an identical analysis mask.
+## within each drug, and then applied to every arm of the primary table. No pharmacology
+## is re-derived, and every basis ends up on an identical analysis mask.
 
 source(file.path(dirname(sub("--file=", "",
   grep("--file=", commandArgs(FALSE), value = TRUE)[1])), "setup.R"))

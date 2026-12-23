@@ -15,7 +15,7 @@
    "dose_value": 1.8,
    "dose_unit": "mg",
    "dose_freq": "OD",
-   "n_randomised": null,
+   "n_randomised": 15,
    "n_analysed_liverfat": 15,
    "outcomes": [
     {
@@ -26,7 +26,7 @@
      "se": 1.9,
      "ci95": null,
      "n": 15,
-     "stat_type": "mean (SEM) 12-week MRS hepatic steatosis (%); baseline 24.3 (2.3). Marked with the section-sign footnote (p<0.01 baseline vs 12 weeks within group).",
+     "stat_type": "mean (SEM) 12-week MRS hepatic steatosis (%); baseline 24.3 (2.3)",
      "est_from_figure": false,
      "source": "Table 1, 'MRS hepatic steatosis (%)' row, GLP-1RA liraglutide columns"
     },
@@ -40,7 +40,7 @@
      "n": 15,
      "stat_type": "absolute reduction in liver fat content (percentage points) over 12 weeks, as printed in the Discussion. No dispersion is printed for this value.",
      "est_from_figure": false,
-     "source": "Discussion, 2nd paragraph: 'the observed reduction in liver fat content (6.2%) in the GLP-1RA arm is similar to previous studies in people with MASLD'. The paper writes it as a bare '%', but it equals the Table 1 baseline-minus-12-week difference in MRS steatosis percentage points (24.3 - 18.1 = 6.2) and is therefore recorded as an ABSOLUTE change; see notes for this judgement."
+     "source": "Discussion, 2nd paragraph; equals the difference of the Table 1 means (24.3 to 18.1)"
     },
     {
      "variable": "weight_change_kg",
@@ -50,9 +50,9 @@
      "se": 0.7,
      "ci95": null,
      "n": 15,
-     "stat_type": "mean (SEM, assumed - the Results text does not label the dispersion) absolute weight change; between-arm p=0.63",
+     "stat_type": "mean absolute change in body weight; dispersion not labelled in the source, taken as a standard error",
      "est_from_figure": false,
-     "source": "Results, 'Body weight, composition, physical activity, and blood pressure': 'the magnitude of weight loss was similar in both arms (-4.7 +/- 1.0 vs. -5.2 +/- 0.7 kg, lifestyle vs. liraglutide, p = 0.63)'; the corresponding Table 1 weight values are 106.9 +/- 5.6 -> 101.7 +/- 5.4 kg (p<0.01 within group)"
+     "source": "Results, section on body weight and composition; Table 1"
     }
    ]
   },
@@ -64,7 +64,7 @@
    "dose_value": null,
    "dose_unit": null,
    "dose_freq": null,
-   "n_randomised": null,
+   "n_randomised": 15,
    "n_analysed_liverfat": 14,
    "outcomes": [
     {
@@ -75,7 +75,7 @@
      "se": 2.1,
      "ci95": null,
      "n": 14,
-     "stat_type": "mean (SEM) 12-week MRS hepatic steatosis (%); baseline 21.1 (2.4). Marked with the section-sign footnote (p<0.01 baseline vs 12 weeks within group).",
+     "stat_type": "mean (SEM) 12-week MRS hepatic steatosis (%); baseline 21.1 (2.4)",
      "est_from_figure": false,
      "source": "Table 1, 'MRS hepatic steatosis (%)' row, Lifestyle columns"
     },
@@ -89,7 +89,7 @@
      "n": 14,
      "stat_type": "absolute reduction in liver fat content (percentage points) over 12 weeks, as printed in the Discussion. No dispersion is printed.",
      "est_from_figure": false,
-     "source": "Discussion, 2nd paragraph: 'We observed a 7.5% reduction in liver fat content in the lifestyle arm.' Written as a bare '%', but it equals the Table 1 baseline-minus-12-week difference in MRS steatosis percentage points (21.1 - 13.6 = 7.5) and is therefore recorded as an ABSOLUTE change; see notes."
+     "source": "Discussion, 2nd paragraph; equals the difference of the Table 1 means (21.1 to 13.6)"
     },
     {
      "variable": "weight_change_kg",
@@ -99,9 +99,9 @@
      "se": 1.0,
      "ci95": null,
      "n": 14,
-     "stat_type": "mean (SEM, assumed - the Results text does not label the dispersion) absolute weight change; between-arm p=0.63",
+     "stat_type": "mean absolute change in body weight; dispersion not labelled in the source, taken as a standard error",
      "est_from_figure": false,
-     "source": "Results, 'Body weight, composition, physical activity, and blood pressure': '(-4.7 +/- 1.0 vs. -5.2 +/- 0.7 kg, lifestyle vs. liraglutide, p = 0.63)'; the corresponding Table 1 weight values are 104.2 +/- 5.8 -> 99.5 +/- 5.4 kg (p<0.01 within group)"
+     "source": "Results, section on body weight and composition; Table 1"
     }
    ]
   }

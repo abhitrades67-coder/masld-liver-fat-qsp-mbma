@@ -5,8 +5,8 @@
 ## Each fit leaves a posterior summary and a run manifest behind. The manifest records the
 ## arguments the fit was run with, and the design is rebuilt here from exactly those
 ## arguments, so the counts in a row describe the dataset that row's posterior was fitted
-## to. A count copied from the size of the arm table would read 42 trials in every row,
-## including the rows that drop trials.
+## to. A count copied from the size of the arm table would read the same number of
+## trials in every row, including the rows that drop trials.
 ##
 ## "Trials" is the number of trials contributing at least one liver-fat or body-weight
 ## observation to the likelihood. A trial whose every observation has been withdrawn is

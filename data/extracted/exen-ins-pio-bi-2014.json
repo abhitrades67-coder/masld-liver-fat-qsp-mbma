@@ -56,45 +56,6 @@
      "stat_type": "mean change from baseline (significant decrease; 71.1 SE 3.5 to 66.5 SE 2.8 kg)",
      "est_from_figure": false,
      "source": "Results text, p.867 (weight change) with pre/post values from Table 1, p.868"
-    },
-    {
-     "variable": "waist_change_cm",
-     "timepoint_wk": 24,
-     "value": -5.1,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 11,
-     "unit": "cm",
-     "stat_type": "mean change from baseline (93.2 SE 2.5 to 88.5 SE 2.7 cm)",
-     "est_from_figure": false,
-     "source": "Results text, p.867 with pre/post values from Table 1, p.868"
-    },
-    {
-     "variable": "hba1c_change_pct",
-     "timepoint_wk": 24,
-     "value": -2.9,
-     "sd": null,
-     "se": 0.4,
-     "ci95": null,
-     "n": 11,
-     "unit": "% (absolute HbA1c percentage points)",
-     "stat_type": "mean change from baseline (mean +/- SE); 8.6 SE 0.4 to 5.7 SE 0.1%",
-     "est_from_figure": false,
-     "source": "Results text, p.867 with pre/post values from Table 1, p.868"
-    },
-    {
-     "variable": "visceral_fat_change_pct",
-     "timepoint_wk": 24,
-     "value": -36,
-     "sd": null,
-     "se": 6,
-     "ci95": null,
-     "n": 11,
-     "unit": "% relative change in visceral fat area",
-     "stat_type": "mean relative change from baseline (159.3 SE 14.4 to 104.1 SE 16.0 cm2)",
-     "est_from_figure": false,
-     "source": "Results text, p.867 / Fig 1B, p.869"
     }
    ]
   },
@@ -103,8 +64,8 @@
    "drug": "insulin lispro mix 25 (Humalog Mix25; 25% insulin lispro / 75% lispro protamine suspension)",
    "drug_class": "premixed insulin",
    "is_placebo": false,
-   "dose_value": 0.4,
-   "dose_unit": "IU/kg per day (starting dose, given twice daily; subsequently up-titrated - final dose not reported)",
+   "dose_value": null,
+   "dose_unit": "IU",
    "dose_freq": "BID",
    "n_randomised": 11,
    "n_analysed_liverfat": 11,
@@ -134,32 +95,6 @@
      "stat_type": "mean at 24 weeks (baseline 23.7, SE 5.0)",
      "est_from_figure": false,
      "source": "Results text, p.867 / Fig 1A, p.869"
-    },
-    {
-     "variable": "hba1c_change_pct",
-     "timepoint_wk": 24,
-     "value": -2.8,
-     "sd": null,
-     "se": 0.3,
-     "ci95": null,
-     "n": 11,
-     "unit": "% (absolute HbA1c percentage points)",
-     "stat_type": "mean change from baseline (mean +/- SE); 9.1 SE 0.3 to 6.3 SE 0.2%",
-     "est_from_figure": false,
-     "source": "Results text, p.867 with pre/post values from Table 1, p.868"
-    },
-    {
-     "variable": "visceral_fat_change_pct",
-     "timepoint_wk": 24,
-     "value": -7,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 11,
-     "unit": "% relative change in visceral fat area (NOT significant)",
-     "stat_type": "mean relative change from baseline, READ BY EYE from the bar chart; the text states only that insulin did not significantly change VF",
-     "est_from_figure": true,
-     "source": "Fig 1B (middle right panel), p.869. Axis calibrated against the exenatide (-36%) and pioglitazone (-30%) bars whose exact values are printed in the Results text, giving confidence of roughly +/-2 percentage points on this read."
     }
    ]
   },
@@ -199,32 +134,6 @@
      "stat_type": "mean at 24 weeks (baseline 20.2, SE 4.2)",
      "est_from_figure": false,
      "source": "Results text, p.867 / Fig 1A, p.869"
-    },
-    {
-     "variable": "hba1c_change_pct",
-     "timepoint_wk": 24,
-     "value": -2.0,
-     "sd": null,
-     "se": 0.4,
-     "ci95": null,
-     "n": 11,
-     "unit": "% (absolute HbA1c percentage points)",
-     "stat_type": "mean change from baseline (mean +/- SE); 8.3 SE 0.4 to 6.3 SE 0.2%",
-     "est_from_figure": false,
-     "source": "Results text, p.867 with pre/post values from Table 1, p.868"
-    },
-    {
-     "variable": "visceral_fat_change_pct",
-     "timepoint_wk": 24,
-     "value": -30,
-     "sd": null,
-     "se": 7,
-     "ci95": null,
-     "n": 11,
-     "unit": "% relative change in visceral fat area",
-     "stat_type": "mean relative change from baseline (112.7 SE 18.8 to 80.0 SE 17.3 cm2)",
-     "est_from_figure": false,
-     "source": "Results text, p.867 / Fig 1B, p.869"
     }
    ]
   }

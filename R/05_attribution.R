@@ -20,9 +20,8 @@
 ##
 ## The mediated/direct split is treated differently, and deliberately. It is a function of
 ## an arm's receptor engagement, baseline and duration, not of its observed liver fat, so it
-## is defined for any engaged arm. Restricting it to arms with a liver-fat reading would cut
-## efinopegdutide from four arms to one, because the Lawitz phase 2b arms report no liver
-## fat. Every engaged non-placebo arm therefore enters the split, and the table carries
+## is defined for any engaged arm, whether or not that arm has a liver-fat reading in the
+## fit. Every engaged non-placebo arm therefore enters the split, and the table carries
 ## n_arms_with_liverfat beside n_arms so a reader can see how much of each drug's summary is
 ## anchored on an observed outcome.
 

@@ -29,7 +29,7 @@
      "unit": "% relative change in hepatic fat",
      "stat_type": "mean relative reduction in hepatic fat from baseline",
      "est_from_figure": false,
-     "source": "Abstract p.2310 and Discussion p.2313 ('Delta = 61% vs. 41%, P < 0.05'; 'we demonstrated a 41% reduction in hepatic fat content following pioglitazone treatment', p.2314)"
+     "source": "Abstract p.2310; Discussion p.2313-2314"
     },
     {
      "variable": "liverfat_endpoint_value",
@@ -52,49 +52,10 @@
      "se": null,
      "ci95": null,
      "n": 10,
-     "unit": "kg (WEIGHT GAIN - positive sign)",
-     "stat_type": "mean change from baseline (significant INCREASE; 93.1 SE 7.5 to 96.8 SE 7.3 kg)",
+     "unit": "kg",
+     "stat_type": "mean change from baseline (93.1 SE 7.5 to 96.8 SE 7.3 kg)",
      "est_from_figure": false,
-     "source": "Results text p.2312 ('Body weight (Delta = 3.7 kg) increased (P < 0.05)') and Abstract p.2310, with pre/post values from Table 1, p.2312"
-    },
-    {
-     "variable": "hba1c_change_pct",
-     "timepoint_wk": 52,
-     "value": -1.0,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 10,
-     "unit": "% (absolute HbA1c percentage points)",
-     "stat_type": "mean change from baseline (8.3 SE 0.4 to 7.3 SE 0.3%)",
-     "est_from_figure": false,
-     "source": "Abstract, p.2310 ('HbA1c (Delta = 1.0%, P < 0.01)'), with pre/post values from Table 1, p.2312"
-    },
-    {
-     "variable": "adiponectin_change",
-     "timepoint_wk": 52,
-     "value": 86,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 10,
-     "unit": "% relative change (INCREASE)",
-     "stat_type": "mean relative increase in plasma adiponectin (8.5 SE 0.8 to 15.8 SE 1.4 ug/mL)",
-     "est_from_figure": false,
-     "source": "Abstract p.2310 and Results (Plasma adiponectin concentration), p.2312-2313 / Fig 1"
-    },
-    {
-     "variable": "triglycerides_change",
-     "timepoint_wk": 52,
-     "value": -14,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 10,
-     "unit": "% relative change",
-     "stat_type": "mean relative decrease in plasma triglyceride (192 SE 25 to 165 SE 19 mg/dL)",
-     "est_from_figure": false,
-     "source": "Abstract p.2310 and Discussion p.2313, with pre/post values from Table 1, p.2312"
+     "source": "Results text and Table 1, p.2312; Abstract p.2310"
     }
    ]
   },
@@ -120,7 +81,7 @@
      "unit": "% relative change in hepatic fat",
      "stat_type": "mean relative reduction in hepatic fat from baseline",
      "est_from_figure": false,
-     "source": "Abstract p.2310 and Discussion p.2313 ('Delta = 61% vs. 41%, P < 0.05')"
+     "source": "Abstract p.2310; Discussion p.2313"
     },
     {
      "variable": "liverfat_endpoint_value",
@@ -143,36 +104,10 @@
      "se": null,
      "ci95": null,
      "n": 11,
-     "unit": "kg (small, NON-significant weight GAIN - positive sign)",
-     "stat_type": "mean change from baseline (NOT significant; 95.5 SE 5.0 to 95.7 SE 5.1 kg). Table 1 marks the week-52 value with *** = P<0.05 vs PIO for the change from baseline, i.e. the weight trajectory differed significantly from the pioglitazone-alone arm.",
+     "unit": "kg",
+     "stat_type": "mean change from baseline (95.5 SE 5.0 to 95.7 SE 5.1 kg)",
      "est_from_figure": false,
-     "source": "Results text p.2312 ('Body weight (Delta = 0.2 kg) did not change significantly') and Abstract p.2310, with pre/post values from Table 1, p.2312"
-    },
-    {
-     "variable": "adiponectin_change",
-     "timepoint_wk": 52,
-     "value": 193,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 11,
-     "unit": "% relative change (INCREASE)",
-     "stat_type": "mean relative increase in plasma adiponectin (7.9 SE 0.9 to 23.2 SE 2.7 ug/mL, 'almost threefold')",
-     "est_from_figure": false,
-     "source": "Abstract p.2310 and Results (Plasma adiponectin concentration), p.2312-2313 / Fig 1"
-    },
-    {
-     "variable": "triglycerides_change",
-     "timepoint_wk": 52,
-     "value": -38,
-     "sd": null,
-     "se": null,
-     "ci95": null,
-     "n": 11,
-     "unit": "% relative change",
-     "stat_type": "mean relative decrease in plasma triglyceride (136 SE 13 to 85 SE 7 mg/dL)",
-     "est_from_figure": false,
-     "source": "Abstract p.2310 and Discussion p.2313, with pre/post values from Table 1, p.2312"
+     "source": "Results text and Table 1, p.2312; Abstract p.2310"
     }
    ]
   }
